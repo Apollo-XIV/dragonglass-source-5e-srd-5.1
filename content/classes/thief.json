@@ -10,10 +10,12 @@
       "rogue-subclass",
       "srd-subclass"
     ],
+    "text": "You hone your skills in the larcenous arts. Burglars, bandits, cutpurses, and other criminals typically follow this archetype, but so do rogues who prefer to think of themselves as professional treasure seekers, explorers, delvers, and investigators. In addition to improving your agility and stealth, you learn skills useful for delving into ancient ruins, reading unfamiliar languages, and using magic items you normally couldn't employ.",
     "levels": {
       "3": {
         "grants": [
-          "srd:thief:thief"
+          "srd:thief:fast-hands",
+          "srd:thief:second-story-work"
         ]
       },
       "9": {
@@ -67,22 +69,6 @@
       "rogue-feature"
     ],
     "text": "When you choose this archetype at 3rd level, you gain the ability to climb faster than normal; climbing no longer costs you extra movement.\n\nIn addition, when you make a running jump, the distance you cover increases by a number of feet equal to your Dexterity modifier."
-  },
-  {
-    "id": "srd:thief:thief",
-    "kind": "subclass-feature",
-    "name": "Thief",
-    "source": "srd",
-    "page": "PHB 97",
-    "tags": [
-      "thief-feature",
-      "rogue-feature"
-    ],
-    "text": "You hone your skills in the larcenous arts. Burglars, bandits, cutpurses, and other criminals typically follow this archetype, but so do rogues who prefer to think of themselves as professional treasure seekers, explorers, delvers, and investigators. In addition to improving your agility and stealth, you learn skills useful for delving into ancient ruins, reading unfamiliar languages, and using magic items you normally couldn't employ.",
-    "grants": [
-      "srd:thief:fast-hands",
-      "srd:thief:second-story-work"
-    ]
   },
   {
     "id": "srd:thief:supreme-sneak",

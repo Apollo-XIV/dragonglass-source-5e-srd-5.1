@@ -10,10 +10,11 @@
       "monk-subclass",
       "srd-subclass"
     ],
+    "text": "Monks of the Way of the Open Hand are the ultimate masters of martial arts combat, whether armed or unarmed. They learn techniques to push and trip their opponents, manipulate ki to heal damage to their bodies, and practice advanced meditation that can protect them from harm.",
     "levels": {
       "3": {
         "grants": [
-          "srd:open-hand:way-of-the-open-hand"
+          "srd:open-hand:open-hand-technique"
         ]
       },
       "6": {
@@ -67,21 +68,6 @@
           "review": "auto"
         }
       }
-    ]
-  },
-  {
-    "id": "srd:open-hand:way-of-the-open-hand",
-    "kind": "subclass-feature",
-    "name": "Way of the Open Hand",
-    "source": "srd",
-    "page": "PHB 79",
-    "tags": [
-      "open-hand-feature",
-      "monk-feature"
-    ],
-    "text": "Monks of the Way of the Open Hand are the ultimate masters of martial arts combat, whether armed or unarmed. They learn techniques to push and trip their opponents, manipulate ki to heal damage to their bodies, and practice advanced meditation that can protect them from harm.",
-    "grants": [
-      "srd:open-hand:open-hand-technique"
     ]
   },
   {
