@@ -397,7 +397,16 @@
     "components": "V, S",
     "duration": "Instantaneous",
     "text": "A creature you touch regains a number of hit points equal to 1d8 + your spellcasting ability modifier. This spell has no effect on undead or constructs.",
-    "higherLevels": "When you cast this spell using a spell slot of 2nd level or higher, the healing increases by 1d8 for each slot level above 1st."
+    "higherLevels": "When you cast this spell using a spell slot of 2nd level or higher, the healing increases by 1d8 for each slot level above 1st.",
+    "actions": [
+      {
+        "id": "cast",
+        "name": "Cure Wounds",
+        "activation": "action",
+        "range": "Touch",
+        "heal": "1d8 + @spellcasting.mod"
+      }
+    ]
   },
   {
     "id": "srd:spell:detect-evil-and-good",
@@ -936,9 +945,11 @@
         "name": "Guiding Bolt",
         "activation": "action",
         "range": "120 feet",
+        "attack": {
+          "type": "ranged-spell"
+        },
         "damage": "4d6",
-        "damageType": "radiant",
-        "notes": "Ranged spell attack."
+        "damageType": "radiant"
       }
     ]
   },
@@ -971,7 +982,16 @@
     "components": "V",
     "duration": "Instantaneous",
     "text": "A creature of your choice that you can see within range regains hit points equal to 1d4 + your spellcasting ability modifier. This spell has no effect on undead or constructs.",
-    "higherLevels": "When you cast this spell using a spell slot of 2nd level or higher, the healing increases by 1d4 for each slot level above 1st."
+    "higherLevels": "When you cast this spell using a spell slot of 2nd level or higher, the healing increases by 1d4 for each slot level above 1st.",
+    "actions": [
+      {
+        "id": "cast",
+        "name": "Healing Word",
+        "activation": "bonus-action",
+        "range": "60 feet",
+        "heal": "1d4 + @spellcasting.mod"
+      }
+    ]
   },
   {
     "id": "srd:spell:hellish-rebuke",
@@ -1248,9 +1268,11 @@
         "name": "Inflict Wounds",
         "activation": "action",
         "range": "Touch",
+        "attack": {
+          "type": "melee-spell"
+        },
         "damage": "3d10",
-        "damageType": "necrotic",
-        "notes": "Melee spell attack."
+        "damageType": "necrotic"
       }
     ]
   },

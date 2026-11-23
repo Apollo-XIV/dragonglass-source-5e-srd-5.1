@@ -731,7 +731,16 @@
     "components": "V",
     "duration": "Instantaneous",
     "text": "As you call out words of restoration, up to six creatures of your choice that you can see within range regain hit points equal to 1d4 + your spellcasting ability modifier. This spell has no effect on undead or constructs.",
-    "higherLevels": "When you cast this spell using a spell slot of 4th level or higher, the healing increases by 1d4 for each slot level above 3rd."
+    "higherLevels": "When you cast this spell using a spell slot of 4th level or higher, the healing increases by 1d4 for each slot level above 3rd.",
+    "actions": [
+      {
+        "id": "cast",
+        "name": "Mass Healing Word",
+        "activation": "bonus-action",
+        "range": "60 feet",
+        "heal": "1d4 + @spellcasting.mod"
+      }
+    ]
   },
   {
     "id": "srd:spell:meld-into-stone",
@@ -1291,9 +1300,11 @@
         "name": "Vampiric Touch",
         "activation": "action",
         "range": "Self",
+        "attack": {
+          "type": "melee-spell"
+        },
         "damage": "3d6",
-        "damageType": "necrotic",
-        "notes": "Melee spell attack."
+        "damageType": "necrotic"
       }
     ]
   },

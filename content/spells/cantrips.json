@@ -78,9 +78,11 @@
         "name": "Chill Touch",
         "activation": "action",
         "range": "120 feet",
+        "attack": {
+          "type": "ranged-spell"
+        },
         "damage": "1d8",
-        "damageType": "necrotic",
-        "notes": "Ranged spell attack."
+        "damageType": "necrotic"
       }
     ]
   },
@@ -179,9 +181,11 @@
         "name": "Eldritch Blast",
         "activation": "action",
         "range": "120 feet",
+        "attack": {
+          "type": "ranged-spell"
+        },
         "damage": "1d10",
-        "damageType": "force",
-        "notes": "Ranged spell attack."
+        "damageType": "force"
       }
     ]
   },
@@ -220,9 +224,11 @@
         "name": "Fire Bolt",
         "activation": "action",
         "range": "120 feet",
+        "attack": {
+          "type": "ranged-spell"
+        },
         "damage": "1d10",
-        "damageType": "fire",
-        "notes": "Ranged spell attack."
+        "damageType": "fire"
       }
     ]
   },
@@ -539,9 +545,11 @@
         "name": "Produce Flame",
         "activation": "action",
         "range": "Self",
+        "attack": {
+          "type": "ranged-spell"
+        },
         "damage": "1d8",
-        "damageType": "fire",
-        "notes": "Ranged spell attack."
+        "damageType": "fire"
       }
     ]
   },
@@ -580,9 +588,11 @@
         "name": "Ray of Frost",
         "activation": "action",
         "range": "60 feet",
+        "attack": {
+          "type": "ranged-spell"
+        },
         "damage": "1d8",
-        "damageType": "cold",
-        "notes": "Ranged spell attack."
+        "damageType": "cold"
       }
     ]
   },
@@ -723,9 +733,11 @@
         "name": "Shocking Grasp",
         "activation": "action",
         "range": "Touch",
+        "attack": {
+          "type": "melee-spell"
+        },
         "damage": "1d8",
-        "damageType": "lightning",
-        "notes": "Melee spell attack."
+        "damageType": "lightning"
       }
     ]
   },
