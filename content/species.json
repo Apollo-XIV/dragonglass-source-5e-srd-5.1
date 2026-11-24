@@ -8,7 +8,28 @@
       "dragonborn-trait"
     ],
     "text": "You have draconic ancestry. Choose one type of dragon from the Draconic Ancestry table. Your breath weapon and damage resistance are determined by the dragon type, as shown in the table.\n\n**Draconic Ancestry**\n| Dragon | Damage Type | Breath Weapon |\n| --- | --- | --- |\n| Black | Acid | 5 by 30 ft. line (Dex. save) |\n| Blue | Lightning | 5 by 30 ft. line (Dex. save) |\n| Brass | Fire | 5 by 30 ft. line (Dex. save) |\n| Bronze | Lightning | 5 by 30 ft. line (Dex. save) |\n| Copper | Acid | 5 by 30 ft. line (Dex. save) |\n| Gold | Fire | 15 ft. cone (Dex. save) |\n| Green | Poison | 15 ft. cone (Con. save) |\n| Red | Fire | 15 ft. cone (Dex. save) |\n| Silver | Cold | 15 ft. cone (Con. save) |\n| White | Cold | 15 ft. cone (Con. save) |",
-    "page": "PHB 32"
+    "page": "PHB 32",
+    "choices": [
+      {
+        "id": "srd:species:dragonborn:ancestry",
+        "name": "Draconic Ancestry",
+        "count": 1,
+        "from": {
+          "ids": [
+            "srd:ancestry:dragonborn:black",
+            "srd:ancestry:dragonborn:blue",
+            "srd:ancestry:dragonborn:brass",
+            "srd:ancestry:dragonborn:bronze",
+            "srd:ancestry:dragonborn:copper",
+            "srd:ancestry:dragonborn:gold",
+            "srd:ancestry:dragonborn:green",
+            "srd:ancestry:dragonborn:red",
+            "srd:ancestry:dragonborn:silver",
+            "srd:ancestry:dragonborn:white"
+          ]
+        }
+      }
+    ]
   },
   {
     "id": "srd:dragonborn:breath-weapon",
@@ -81,22 +102,6 @@
       "srd:dragonborn:draconic-ancestry",
       "srd:dragonborn:breath-weapon",
       "srd:dragonborn:damage-resistance"
-    ],
-    "choices": [
-      {
-        "id": "srd:species:dragonborn:resistance",
-        "name": "Damage Resistance",
-        "count": 1,
-        "from": {
-          "ids": [
-            "srd:resistance:acid",
-            "srd:resistance:cold",
-            "srd:resistance:fire",
-            "srd:resistance:lightning",
-            "srd:resistance:poison"
-          ]
-        }
-      }
     ],
     "modifiers": [
       {
@@ -172,7 +177,21 @@
       "dwarf-trait"
     ],
     "text": "You gain proficiency with the artisan's tools of your choice: Smith's tools, brewer's supplies, or mason's tools.",
-    "page": "PHB 18"
+    "page": "PHB 18",
+    "choices": [
+      {
+        "id": "srd:species:dwarf:tool",
+        "name": "Tool Proficiency",
+        "count": 1,
+        "from": {
+          "ids": [
+            "srd:tool:smiths-tools",
+            "srd:tool:brewers-supplies",
+            "srd:tool:masons-tools"
+          ]
+        }
+      }
+    ]
   },
   {
     "id": "srd:dwarf:stonecunning",
@@ -219,31 +238,6 @@
       "srd:dwarf:tool-proficiency",
       "srd:dwarf:stonecunning"
     ],
-    "choices": [
-      {
-        "id": "srd:species:dwarf:tool",
-        "name": "Tool Proficiency",
-        "count": 1,
-        "from": {
-          "ids": [
-            "srd:tool:smiths-tools",
-            "srd:tool:brewers-supplies",
-            "srd:tool:masons-tools"
-          ]
-        }
-      },
-      {
-        "id": "srd:species:dwarf:subspecies",
-        "name": "Subrace",
-        "count": 1,
-        "from": {
-          "kind": "subspecies",
-          "tags": [
-            "dwarf-subspecies"
-          ]
-        }
-      }
-    ],
     "modifiers": [
       {
         "target": "abilities.con.score",
@@ -276,6 +270,19 @@
         "value": [
           "poison"
         ]
+      }
+    ],
+    "choices": [
+      {
+        "id": "srd:species:dwarf:subspecies",
+        "name": "Subrace",
+        "count": 1,
+        "from": {
+          "kind": "subspecies",
+          "tags": [
+            "dwarf-subspecies"
+          ]
+        }
       }
     ]
   },
@@ -453,7 +460,21 @@
       "elf-high-trait"
     ],
     "text": "You know one cantrip of your choice from the wizard spell list. Intelligence is your spellcasting ability for it.",
-    "page": "PHB 23"
+    "page": "PHB 23",
+    "choices": [
+      {
+        "id": "srd:subspecies:elf-high:known-spells",
+        "name": "Cantrip",
+        "count": 1,
+        "from": {
+          "kind": "spell",
+          "allTags": [
+            "spell-level:0",
+            "wizard-spell"
+          ]
+        }
+      }
+    ]
   },
   {
     "id": "srd:subspecies:elf-high:extra-language",
@@ -464,7 +485,20 @@
       "elf-high-trait"
     ],
     "text": "You can speak, read, and write one extra language of your choosing.",
-    "page": "PHB 23"
+    "page": "PHB 23",
+    "choices": [
+      {
+        "id": "srd:subspecies:elf-high:language",
+        "name": "Language",
+        "count": 1,
+        "from": {
+          "kind": "language",
+          "tags": [
+            "standard-language"
+          ]
+        }
+      }
+    ]
   },
   {
     "id": "srd:subspecies:elf-high",
@@ -484,31 +518,6 @@
       "srd:subspecies:elf-high:elf-weapon-training",
       "srd:subspecies:elf-high:cantrip",
       "srd:subspecies:elf-high:extra-language"
-    ],
-    "choices": [
-      {
-        "id": "srd:subspecies:elf-high:language",
-        "name": "Language",
-        "count": 1,
-        "from": {
-          "kind": "language",
-          "tags": [
-            "standard-language"
-          ]
-        }
-      },
-      {
-        "id": "srd:subspecies:elf-high:known-spells",
-        "name": "Cantrip",
-        "count": 1,
-        "from": {
-          "kind": "spell",
-          "allTags": [
-            "spell-level:0",
-            "wizard-spell"
-          ]
-        }
-      }
     ],
     "modifiers": [
       {
@@ -695,7 +704,17 @@
       "half-elf-trait"
     ],
     "text": "You gain proficiency in two skills of your choice.",
-    "page": "PHB 38"
+    "page": "PHB 38",
+    "choices": [
+      {
+        "id": "srd:species:half-elf:skill",
+        "name": "Skill Proficiency",
+        "count": 2,
+        "from": {
+          "kind": "skill"
+        }
+      }
+    ]
   },
   {
     "id": "srd:species:half-elf",
@@ -729,14 +748,6 @@
             "srd:ability-point:int",
             "srd:ability-point:wis"
           ]
-        }
-      },
-      {
-        "id": "srd:species:half-elf:skill",
-        "name": "Skill Proficiency",
-        "count": 2,
-        "from": {
-          "kind": "skill"
         }
       },
       {

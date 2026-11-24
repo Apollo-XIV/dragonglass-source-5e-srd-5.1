@@ -157,5 +157,18 @@
     "display": "list",
     "browsable": true,
     "order": 123
+  },
+  {
+    "id": "srd:kind:ancestry",
+    "kind": "kind",
+    "name": "Ancestry",
+    "source": "srd",
+    "key": "ancestry",
+    "label": "Ancestry",
+    "plural": "Ancestries",
+    "tab": null,
+    "display": "list",
+    "browsable": true,
+    "order": 131
   }
 ]
