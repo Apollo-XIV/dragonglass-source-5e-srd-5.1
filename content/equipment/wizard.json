@@ -1,0 +1,100 @@
+[
+  {
+    "id": "srd:wizard:kit:2a",
+    "kind": "equipment-option",
+    "name": "Component pouch",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:component-pouch"
+      }
+    ]
+  },
+  {
+    "id": "srd:wizard:kit:2b",
+    "kind": "equipment-option",
+    "name": "A arcane focus",
+    "source": "srd",
+    "choices": [
+      {
+        "id": "srd:wizard:kit:2b:pick",
+        "name": "Arcane focus",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "tags": [
+            "arcane-focus"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "srd:wizard:kit",
+    "kind": "equipment-option",
+    "name": "Equipment",
+    "source": "srd",
+    "text": "(a) a quarterstaff or (b) a dagger\n(a) a component pouch or (b) an arcane focus\n(a) a scholar's pack or (b) an explorer's pack\nA spellbook",
+    "equipment": [
+      {
+        "item": "srd:item:spellbook"
+      }
+    ],
+    "choices": [
+      {
+        "id": "srd:wizard:kit:group:1",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "ids": [
+            "srd:item:quarterstaff",
+            "srd:item:dagger"
+          ]
+        },
+        "text": "(a) a quarterstaff or (b) a dagger"
+      },
+      {
+        "id": "srd:wizard:kit:group:2",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:wizard:kit:2a",
+            "srd:wizard:kit:2b"
+          ]
+        },
+        "text": "(a) a component pouch or (b) an arcane focus"
+      },
+      {
+        "id": "srd:wizard:kit:group:3",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "ids": [
+            "srd:item:scholars-pack",
+            "srd:item:explorers-pack"
+          ]
+        },
+        "text": "(a) a scholar's pack or (b) an explorer's pack"
+      }
+    ]
+  },
+  {
+    "id": "srd:wizard:gold",
+    "kind": "equipment-option",
+    "name": "Starting gold",
+    "source": "srd",
+    "text": "4d4 × 10 gp",
+    "equipment": [
+      {
+        "gold": {
+          "dice": "4d4",
+          "multiplier": 10
+        }
+      }
+    ]
+  }
+]

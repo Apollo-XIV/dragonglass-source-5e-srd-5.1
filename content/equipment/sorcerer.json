@@ -1,0 +1,135 @@
+[
+  {
+    "id": "srd:sorcerer:kit:1a",
+    "kind": "equipment-option",
+    "name": "Light crossbow and crossbow bolts (20)",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:light-crossbow"
+      },
+      {
+        "item": "srd:item:crossbow-bolts-20"
+      }
+    ]
+  },
+  {
+    "id": "srd:sorcerer:kit:1b",
+    "kind": "equipment-option",
+    "name": "A simple weapon",
+    "source": "srd",
+    "choices": [
+      {
+        "id": "srd:sorcerer:kit:1b:pick",
+        "name": "Simple weapon",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "allTags": [
+            "weapon",
+            "simple-weapon"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "srd:sorcerer:kit:2a",
+    "kind": "equipment-option",
+    "name": "Component pouch",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:component-pouch"
+      }
+    ]
+  },
+  {
+    "id": "srd:sorcerer:kit:2b",
+    "kind": "equipment-option",
+    "name": "A arcane focus",
+    "source": "srd",
+    "choices": [
+      {
+        "id": "srd:sorcerer:kit:2b:pick",
+        "name": "Arcane focus",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "tags": [
+            "arcane-focus"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "srd:sorcerer:kit",
+    "kind": "equipment-option",
+    "name": "Equipment",
+    "source": "srd",
+    "text": "(a) a light crossbow and 20 bolts or (b) any simple weapon\n(a) a component pouch or (b) an arcane focus\n(a) a dungeoneer's pack or (b) an explorer's pack\nTwo daggers",
+    "equipment": [
+      {
+        "item": "srd:item:dagger",
+        "quantity": 2
+      }
+    ],
+    "choices": [
+      {
+        "id": "srd:sorcerer:kit:group:1",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:sorcerer:kit:1a",
+            "srd:sorcerer:kit:1b"
+          ]
+        },
+        "text": "(a) a light crossbow and 20 bolts or (b) any simple weapon"
+      },
+      {
+        "id": "srd:sorcerer:kit:group:2",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:sorcerer:kit:2a",
+            "srd:sorcerer:kit:2b"
+          ]
+        },
+        "text": "(a) a component pouch or (b) an arcane focus"
+      },
+      {
+        "id": "srd:sorcerer:kit:group:3",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "ids": [
+            "srd:item:dungeoneers-pack",
+            "srd:item:explorers-pack"
+          ]
+        },
+        "text": "(a) a dungeoneer's pack or (b) an explorer's pack"
+      }
+    ]
+  },
+  {
+    "id": "srd:sorcerer:gold",
+    "kind": "equipment-option",
+    "name": "Starting gold",
+    "source": "srd",
+    "text": "3d4 × 10 gp",
+    "equipment": [
+      {
+        "gold": {
+          "dice": "3d4",
+          "multiplier": 10
+        }
+      }
+    ]
+  }
+]

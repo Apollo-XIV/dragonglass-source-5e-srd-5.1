@@ -1,0 +1,102 @@
+[
+  {
+    "id": "srd:item:10-feet-of-string",
+    "kind": "item",
+    "name": "10 feet of string",
+    "source": "srd",
+    "itemType": "gear",
+    "tags": [
+      "equipment"
+    ]
+  },
+  {
+    "id": "srd:item:alms-box",
+    "kind": "item",
+    "name": "Alms box",
+    "source": "srd",
+    "itemType": "gear",
+    "tags": [
+      "equipment"
+    ]
+  },
+  {
+    "id": "srd:item:block-of-incense",
+    "kind": "item",
+    "name": "Block of incense",
+    "source": "srd",
+    "itemType": "gear",
+    "tags": [
+      "equipment"
+    ]
+  },
+  {
+    "id": "srd:item:censer",
+    "kind": "item",
+    "name": "Censer",
+    "source": "srd",
+    "itemType": "gear",
+    "tags": [
+      "equipment"
+    ]
+  },
+  {
+    "id": "srd:item:holy-symbol",
+    "kind": "item",
+    "name": "Holy symbol",
+    "source": "srd",
+    "itemType": "gear",
+    "tags": [
+      "equipment"
+    ]
+  },
+  {
+    "id": "srd:item:little-bag-of-sand",
+    "kind": "item",
+    "name": "Little bag of sand",
+    "source": "srd",
+    "itemType": "gear",
+    "tags": [
+      "equipment"
+    ]
+  },
+  {
+    "id": "srd:item:prayer-wheel",
+    "kind": "item",
+    "name": "Prayer wheel",
+    "source": "srd",
+    "itemType": "gear",
+    "tags": [
+      "equipment"
+    ]
+  },
+  {
+    "id": "srd:item:small-knife",
+    "kind": "item",
+    "name": "Small knife",
+    "source": "srd",
+    "itemType": "gear",
+    "tags": [
+      "equipment"
+    ]
+  },
+  {
+    "id": "srd:item:sticks-of-incense",
+    "kind": "item",
+    "name": "Sticks of incense",
+    "source": "srd",
+    "itemType": "gear",
+    "tags": [
+      "equipment"
+    ]
+  },
+  {
+    "id": "srd:item:vestments",
+    "kind": "item",
+    "name": "Vestments",
+    "source": "srd",
+    "itemType": "gear",
+    "tags": [
+      "equipment"
+    ]
+  }
+]

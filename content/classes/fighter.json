@@ -98,6 +98,17 @@
       "1": {
         "choices": [
           {
+            "id": "srd:fighter:starting-equipment",
+            "count": 1,
+            "from": {
+              "kind": "equipment-option",
+              "ids": [
+                "srd:fighter:kit",
+                "srd:fighter:gold"
+              ]
+            }
+          },
+          {
             "id": "srd:class:fighter:skill",
             "name": "Skill Proficiency",
             "count": 2,

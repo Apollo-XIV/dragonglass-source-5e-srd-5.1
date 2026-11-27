@@ -1,0 +1,89 @@
+[
+  {
+    "id": "srd:monk:kit:1a",
+    "kind": "equipment-option",
+    "name": "Shortsword",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:shortsword"
+      }
+    ]
+  },
+  {
+    "id": "srd:monk:kit:1b",
+    "kind": "equipment-option",
+    "name": "A simple weapon",
+    "source": "srd",
+    "choices": [
+      {
+        "id": "srd:monk:kit:1b:pick",
+        "name": "Simple weapon",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "allTags": [
+            "weapon",
+            "simple-weapon"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "srd:monk:kit",
+    "kind": "equipment-option",
+    "name": "Equipment",
+    "source": "srd",
+    "text": "(a) a shortsword or (b) any simple weapon\n(a) a dungeoneer's pack or (b) an explorer's pack\n10 darts",
+    "equipment": [
+      {
+        "item": "srd:item:dart",
+        "quantity": 10
+      }
+    ],
+    "choices": [
+      {
+        "id": "srd:monk:kit:group:1",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:monk:kit:1a",
+            "srd:monk:kit:1b"
+          ]
+        },
+        "text": "(a) a shortsword or (b) any simple weapon"
+      },
+      {
+        "id": "srd:monk:kit:group:2",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "ids": [
+            "srd:item:dungeoneers-pack",
+            "srd:item:explorers-pack"
+          ]
+        },
+        "text": "(a) a dungeoneer's pack or (b) an explorer's pack"
+      }
+    ]
+  },
+  {
+    "id": "srd:monk:gold",
+    "kind": "equipment-option",
+    "name": "Starting gold",
+    "source": "srd",
+    "text": "5d4 gp",
+    "equipment": [
+      {
+        "gold": {
+          "dice": "5d4",
+          "multiplier": 1
+        }
+      }
+    ]
+  }
+]

@@ -149,7 +149,8 @@
     "name": "Backpack",
     "source": "srd",
     "tags": [
-      "equipment"
+      "equipment",
+      "container"
     ],
     "page": "PHB 153",
     "itemType": "gear",
@@ -236,7 +237,8 @@
     "name": "Basket",
     "source": "srd",
     "tags": [
-      "equipment"
+      "equipment",
+      "container"
     ],
     "page": "PHB 153",
     "itemType": "gear",
@@ -346,13 +348,59 @@
     "tags": [
       "equipment",
       "bundle",
-      "pack"
+      "pack",
+      "container"
     ],
     "page": "PHB 151",
     "itemType": "gear",
     "weight": 44.5,
     "value": 1600,
-    "text": "Includes:\n\n- a backpack\n- a bag of 1,000 ball bearings\n- 10 feet of string\n- a bell\n- 5 candles\n- a crowbar\n- a hammer\n- 10 pitons\n- a hooded lantern\n- 2 flasks of oil\n- 5 days rations\n- a tinderbox\n- a waterskin\n- 50 feet of hempen rope"
+    "text": "Includes:\n\n- a backpack\n- a bag of 1,000 ball bearings\n- 10 feet of string\n- a bell\n- 5 candles\n- a crowbar\n- a hammer\n- 10 pitons\n- a hooded lantern\n- 2 flasks of oil\n- 5 days rations\n- a tinderbox\n- a waterskin\n- 50 feet of hempen rope",
+    "contents": [
+      {
+        "item": "srd:item:ball-bearings-bag-of-1-000"
+      },
+      {
+        "item": "srd:item:10-feet-of-string"
+      },
+      {
+        "item": "srd:item:bell"
+      },
+      {
+        "item": "srd:item:candle",
+        "quantity": 5
+      },
+      {
+        "item": "srd:item:crowbar"
+      },
+      {
+        "item": "srd:item:hammer"
+      },
+      {
+        "item": "srd:item:piton",
+        "quantity": 10
+      },
+      {
+        "item": "srd:item:hooded-lantern"
+      },
+      {
+        "item": "srd:item:oil-flask",
+        "quantity": 2
+      },
+      {
+        "item": "srd:item:rations-1-day",
+        "quantity": 5
+      },
+      {
+        "item": "srd:item:tinderbox"
+      },
+      {
+        "item": "srd:item:waterskin"
+      },
+      {
+        "item": "srd:item:hempen-rope-50-feet"
+      }
+    ]
   },
   {
     "id": "srd:item:burnt-othur-fumes",
@@ -492,7 +540,8 @@
     "name": "Chest",
     "source": "srd",
     "tags": [
-      "equipment"
+      "equipment",
+      "container"
     ],
     "page": "PHB 153",
     "itemType": "gear",
@@ -678,7 +727,8 @@
     "name": "Crossbow Bolt Case",
     "source": "srd",
     "tags": [
-      "equipment"
+      "equipment",
+      "container"
     ],
     "page": "PHB 151",
     "itemType": "gear",
@@ -722,13 +772,52 @@
     "tags": [
       "equipment",
       "bundle",
-      "pack"
+      "pack",
+      "container"
     ],
     "page": "PHB 151",
     "itemType": "gear",
     "weight": 36,
     "value": 3900,
-    "text": "Includes:\n\n- a chest\n- 2 cases for maps and scrolls\n- a set of fine clothes\n- a bottle of ink\n- an ink pen\n- a lamp\n- 2 flasks of oil\n- 5 sheets of paper\n- a vial of perfume\n- sealing wax\n- soap"
+    "text": "Includes:\n\n- a chest\n- 2 cases for maps and scrolls\n- a set of fine clothes\n- a bottle of ink\n- an ink pen\n- a lamp\n- 2 flasks of oil\n- 5 sheets of paper\n- a vial of perfume\n- sealing wax\n- soap",
+    "contents": [
+      {
+        "item": "srd:item:chest"
+      },
+      {
+        "item": "srd:item:map-or-scroll-case",
+        "quantity": 2
+      },
+      {
+        "item": "srd:item:fine-clothes"
+      },
+      {
+        "item": "srd:item:ink-1-ounce-bottle"
+      },
+      {
+        "item": "srd:item:ink-pen"
+      },
+      {
+        "item": "srd:item:lamp"
+      },
+      {
+        "item": "srd:item:oil-flask",
+        "quantity": 2
+      },
+      {
+        "item": "srd:item:paper-one-sheet",
+        "quantity": 5
+      },
+      {
+        "item": "srd:item:perfume-vial"
+      },
+      {
+        "item": "srd:item:sealing-wax"
+      },
+      {
+        "item": "srd:item:soap"
+      }
+    ]
   },
   {
     "id": "srd:item:drow-poison",
@@ -751,13 +840,43 @@
     "tags": [
       "equipment",
       "bundle",
-      "pack"
+      "pack",
+      "container"
     ],
     "page": "PHB 151",
     "itemType": "gear",
     "weight": 61.5,
     "value": 1200,
-    "text": "Includes:\n\n- a backpack\n- a crowbar\n- a hammer\n- 10 pitons\n- 10 torches\n- a tinderbox\n- 10 days of rations\n- a waterskin\n- 50 feet of hempen rope"
+    "text": "Includes:\n\n- a backpack\n- a crowbar\n- a hammer\n- 10 pitons\n- 10 torches\n- a tinderbox\n- 10 days of rations\n- a waterskin\n- 50 feet of hempen rope",
+    "contents": [
+      {
+        "item": "srd:item:crowbar"
+      },
+      {
+        "item": "srd:item:hammer"
+      },
+      {
+        "item": "srd:item:piton",
+        "quantity": 10
+      },
+      {
+        "item": "srd:item:torch",
+        "quantity": 10
+      },
+      {
+        "item": "srd:item:tinderbox"
+      },
+      {
+        "item": "srd:item:rations-1-day",
+        "quantity": 10
+      },
+      {
+        "item": "srd:item:waterskin"
+      },
+      {
+        "item": "srd:item:hempen-rope-50-feet"
+      }
+    ]
   },
   {
     "id": "srd:item:emblem",
@@ -780,13 +899,37 @@
     "tags": [
       "equipment",
       "bundle",
-      "pack"
+      "pack",
+      "container"
     ],
     "page": "PHB 151",
     "itemType": "gear",
     "weight": 38,
     "value": 4000,
-    "text": "Includes:\n\n- a backpack\n- a bedroll\n- 2 costumes\n- 5 candles\n- 5 days of rations\n- a waterskin\n- a disguise kit"
+    "text": "Includes:\n\n- a backpack\n- a bedroll\n- 2 costumes\n- 5 candles\n- 5 days of rations\n- a waterskin\n- a disguise kit",
+    "contents": [
+      {
+        "item": "srd:item:bedroll"
+      },
+      {
+        "item": "srd:item:costume-clothes",
+        "quantity": 2
+      },
+      {
+        "item": "srd:item:candle",
+        "quantity": 5
+      },
+      {
+        "item": "srd:item:rations-1-day",
+        "quantity": 5
+      },
+      {
+        "item": "srd:item:waterskin"
+      },
+      {
+        "item": "srd:item:disguise-kit"
+      }
+    ]
   },
   {
     "id": "srd:item:essence-of-ether",
@@ -809,13 +952,39 @@
     "tags": [
       "equipment",
       "bundle",
-      "pack"
+      "pack",
+      "container"
     ],
     "page": "PHB 151",
     "itemType": "gear",
     "weight": 59,
     "value": 1000,
-    "text": "Includes:\n\n- a backpack\n- a bedroll\n- a mess kit\n- a tinderbox\n- 10 torches\n- 10 days of rations\n- a waterskin\n- 50 feet of hempen rope"
+    "text": "Includes:\n\n- a backpack\n- a bedroll\n- a mess kit\n- a tinderbox\n- 10 torches\n- 10 days of rations\n- a waterskin\n- 50 feet of hempen rope",
+    "contents": [
+      {
+        "item": "srd:item:bedroll"
+      },
+      {
+        "item": "srd:item:mess-kit"
+      },
+      {
+        "item": "srd:item:tinderbox"
+      },
+      {
+        "item": "srd:item:torch",
+        "quantity": 10
+      },
+      {
+        "item": "srd:item:rations-1-day",
+        "quantity": 10
+      },
+      {
+        "item": "srd:item:waterskin"
+      },
+      {
+        "item": "srd:item:hempen-rope-50-feet"
+      }
+    ]
   },
   {
     "id": "srd:item:fine-clothes",
@@ -1315,7 +1484,8 @@
     "name": "Map or Scroll Case",
     "source": "srd",
     "tags": [
-      "equipment"
+      "equipment",
+      "container"
     ],
     "page": "PHB 151",
     "itemType": "gear",
@@ -1599,7 +1769,8 @@
     "name": "Pouch",
     "source": "srd",
     "tags": [
-      "equipment"
+      "equipment",
+      "container"
     ],
     "page": "PHB 153",
     "itemType": "gear",
@@ -1615,13 +1786,46 @@
     "tags": [
       "equipment",
       "bundle",
-      "pack"
+      "pack",
+      "container"
     ],
     "page": "PHB 151",
     "itemType": "gear",
     "weight": 24,
     "value": 1900,
-    "text": "Includes:\n\n- a backpack\n- a blanket\n- 10 candles\n- a tinderbox\n- an alms box\n- 2 blocks of incense\n- a censer\n- vestments\n- 2 days of rations\n- a waterskin."
+    "text": "Includes:\n\n- a backpack\n- a blanket\n- 10 candles\n- a tinderbox\n- an alms box\n- 2 blocks of incense\n- a censer\n- vestments\n- 2 days of rations\n- a waterskin.",
+    "contents": [
+      {
+        "item": "srd:item:blanket"
+      },
+      {
+        "item": "srd:item:candle",
+        "quantity": 10
+      },
+      {
+        "item": "srd:item:tinderbox"
+      },
+      {
+        "item": "srd:item:rations-1-day",
+        "quantity": 2
+      },
+      {
+        "item": "srd:item:waterskin"
+      },
+      {
+        "item": "srd:item:alms-box"
+      },
+      {
+        "item": "srd:item:block-of-incense",
+        "quantity": 2
+      },
+      {
+        "item": "srd:item:censer"
+      },
+      {
+        "item": "srd:item:vestments"
+      }
+    ]
   },
   {
     "id": "srd:item:purple-worm-poison",
@@ -1642,7 +1846,8 @@
     "name": "Quiver",
     "source": "srd",
     "tags": [
-      "equipment"
+      "equipment",
+      "container"
     ],
     "page": "PHB 153",
     "itemType": "gear",
@@ -1711,7 +1916,8 @@
     "name": "Sack",
     "source": "srd",
     "tags": [
-      "equipment"
+      "equipment",
+      "container"
     ],
     "page": "PHB 153",
     "itemType": "gear",
@@ -1755,13 +1961,34 @@
     "tags": [
       "equipment",
       "bundle",
-      "pack"
+      "pack",
+      "container"
     ],
     "page": "PHB 151",
     "itemType": "gear",
     "weight": 10,
     "value": 4000,
-    "text": "Includes:\n\n- a backpack\n- a book of lore\n- a bottle of ink\n- an ink pen\n- 10 sheets of parchment\n- a little bag of sand\n- a small knife."
+    "text": "Includes:\n\n- a backpack\n- a book of lore\n- a bottle of ink\n- an ink pen\n- 10 sheets of parchment\n- a little bag of sand\n- a small knife.",
+    "contents": [
+      {
+        "item": "srd:item:book"
+      },
+      {
+        "item": "srd:item:ink-1-ounce-bottle"
+      },
+      {
+        "item": "srd:item:ink-pen"
+      },
+      {
+        "item": "srd:item:parchment-one-sheet"
+      },
+      {
+        "item": "srd:item:little-bag-of-sand"
+      },
+      {
+        "item": "srd:item:small-knife"
+      }
+    ]
   },
   {
     "id": "srd:item:sealing-wax",

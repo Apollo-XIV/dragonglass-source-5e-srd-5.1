@@ -104,6 +104,17 @@
       "1": {
         "choices": [
           {
+            "id": "srd:sorcerer:starting-equipment",
+            "count": 1,
+            "from": {
+              "kind": "equipment-option",
+              "ids": [
+                "srd:sorcerer:kit",
+                "srd:sorcerer:gold"
+              ]
+            }
+          },
+          {
             "id": "srd:class:sorcerer:skill",
             "name": "Skill Proficiency",
             "count": 2,

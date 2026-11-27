@@ -60,6 +60,17 @@
       "1": {
         "choices": [
           {
+            "id": "srd:paladin:starting-equipment",
+            "count": 1,
+            "from": {
+              "kind": "equipment-option",
+              "ids": [
+                "srd:paladin:kit",
+                "srd:paladin:gold"
+              ]
+            }
+          },
+          {
             "id": "srd:class:paladin:skill",
             "name": "Skill Proficiency",
             "count": 2,

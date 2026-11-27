@@ -101,6 +101,17 @@
       "1": {
         "choices": [
           {
+            "id": "srd:ranger:starting-equipment",
+            "count": 1,
+            "from": {
+              "kind": "equipment-option",
+              "ids": [
+                "srd:ranger:kit",
+                "srd:ranger:gold"
+              ]
+            }
+          },
+          {
             "id": "srd:class:ranger:skill",
             "name": "Skill Proficiency",
             "count": 3,

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "srd:ranger:kit:2a",
+    "kind": "equipment-option",
+    "name": "Shortsword (×2)",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:shortsword",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "srd:ranger:kit:2b",
+    "kind": "equipment-option",
+    "name": "2 simple melee weapons",
+    "source": "srd",
+    "choices": [
+      {
+        "id": "srd:ranger:kit:2b:pick",
+        "name": "Simple melee weapon",
+        "count": 2,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "allTags": [
+            "simple-weapon",
+            "melee-weapon"
+          ]
+        },
+        "repeatable": true
+      }
+    ]
+  },
+  {
+    "id": "srd:ranger:kit",
+    "kind": "equipment-option",
+    "name": "Equipment",
+    "source": "srd",
+    "text": "(a) scale mail or (b) leather armor\n(a) two shortswords or (b) two simple melee weapons\n(a) a dungeoneer's pack or (b) an explorer's pack\nA longbow and a quiver of 20 arrows",
+    "equipment": [
+      {
+        "item": "srd:item:longbow"
+      },
+      {
+        "item": "srd:item:arrows-20"
+      }
+    ],
+    "choices": [
+      {
+        "id": "srd:ranger:kit:group:1",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "ids": [
+            "srd:item:scale-mail",
+            "srd:item:leather-armor"
+          ]
+        },
+        "text": "(a) scale mail or (b) leather armor"
+      },
+      {
+        "id": "srd:ranger:kit:group:2",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:ranger:kit:2a",
+            "srd:ranger:kit:2b"
+          ]
+        },
+        "text": "(a) two shortswords or (b) two simple melee weapons"
+      },
+      {
+        "id": "srd:ranger:kit:group:3",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "ids": [
+            "srd:item:dungeoneers-pack",
+            "srd:item:explorers-pack"
+          ]
+        },
+        "text": "(a) a dungeoneer's pack or (b) an explorer's pack"
+      }
+    ]
+  },
+  {
+    "id": "srd:ranger:gold",
+    "kind": "equipment-option",
+    "name": "Starting gold",
+    "source": "srd",
+    "text": "5d4 × 10 gp",
+    "equipment": [
+      {
+        "gold": {
+          "dice": "5d4",
+          "multiplier": 10
+        }
+      }
+    ]
+  }
+]

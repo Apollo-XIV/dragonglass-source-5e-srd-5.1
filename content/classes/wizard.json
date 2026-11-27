@@ -83,6 +83,17 @@
       "1": {
         "choices": [
           {
+            "id": "srd:wizard:starting-equipment",
+            "count": 1,
+            "from": {
+              "kind": "equipment-option",
+              "ids": [
+                "srd:wizard:kit",
+                "srd:wizard:gold"
+              ]
+            }
+          },
+          {
             "id": "srd:class:wizard:skill",
             "name": "Skill Proficiency",
             "count": 2,

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "srd:acolyte:kit:1a",
+    "kind": "equipment-option",
+    "name": "Prayer book",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:book",
+        "name": "prayer book"
+      }
+    ]
+  },
+  {
+    "id": "srd:acolyte:kit:1b",
+    "kind": "equipment-option",
+    "name": "Prayer wheel",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:prayer-wheel"
+      }
+    ]
+  }
+]

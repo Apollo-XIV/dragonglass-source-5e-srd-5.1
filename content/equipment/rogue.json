@@ -1,0 +1,102 @@
+[
+  {
+    "id": "srd:rogue:kit:2a",
+    "kind": "equipment-option",
+    "name": "Shortbow and arrows (20)",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:shortbow"
+      },
+      {
+        "item": "srd:item:arrows-20"
+      }
+    ]
+  },
+  {
+    "id": "srd:rogue:kit:2b",
+    "kind": "equipment-option",
+    "name": "Shortsword",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:shortsword"
+      }
+    ]
+  },
+  {
+    "id": "srd:rogue:kit",
+    "kind": "equipment-option",
+    "name": "Equipment",
+    "source": "srd",
+    "text": "(a) a rapier or (b) a shortsword\n(a) a shortbow and quiver of 20 arrows or (b) a shortsword\n(a) a burglar's pack, (b) a dungeoneer's pack, or (c) an explorer's pack\nLeather armor, two daggers, and thieves' tools",
+    "equipment": [
+      {
+        "item": "srd:item:leather-armor"
+      },
+      {
+        "item": "srd:item:dagger",
+        "quantity": 2
+      },
+      {
+        "item": "srd:item:thieves-tools"
+      }
+    ],
+    "choices": [
+      {
+        "id": "srd:rogue:kit:group:1",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "ids": [
+            "srd:item:rapier",
+            "srd:item:shortsword"
+          ]
+        },
+        "text": "(a) a rapier or (b) a shortsword"
+      },
+      {
+        "id": "srd:rogue:kit:group:2",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:rogue:kit:2a",
+            "srd:rogue:kit:2b"
+          ]
+        },
+        "text": "(a) a shortbow and quiver of 20 arrows or (b) a shortsword"
+      },
+      {
+        "id": "srd:rogue:kit:group:3",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "ids": [
+            "srd:item:burglars-pack",
+            "srd:item:dungeoneers-pack",
+            "srd:item:explorers-pack"
+          ]
+        },
+        "text": "(a) a burglar's pack, (b) a dungeoneer's pack, or (c) an explorer's pack"
+      }
+    ]
+  },
+  {
+    "id": "srd:rogue:gold",
+    "kind": "equipment-option",
+    "name": "Starting gold",
+    "source": "srd",
+    "text": "4d4 × 10 gp",
+    "equipment": [
+      {
+        "gold": {
+          "dice": "4d4",
+          "multiplier": 10
+        }
+      }
+    ]
+  }
+]

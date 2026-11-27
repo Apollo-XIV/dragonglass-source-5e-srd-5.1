@@ -88,13 +88,18 @@
     },
     "levels": {
       "1": {
-        "grants": [
-          "srd:tool:thieves-tools",
-          "srd:rogue:expertise",
-          "srd:rogue:sneak-attack",
-          "srd:rogue:thieves-cant"
-        ],
         "choices": [
+          {
+            "id": "srd:rogue:starting-equipment",
+            "count": 1,
+            "from": {
+              "kind": "equipment-option",
+              "ids": [
+                "srd:rogue:kit",
+                "srd:rogue:gold"
+              ]
+            }
+          },
           {
             "id": "srd:class:rogue:skill",
             "name": "Skill Proficiency",
@@ -136,6 +141,12 @@
               ]
             }
           }
+        ],
+        "grants": [
+          "srd:tool:thieves-tools",
+          "srd:rogue:expertise",
+          "srd:rogue:sneak-attack",
+          "srd:rogue:thieves-cant"
         ],
         "modifiers": [
           {

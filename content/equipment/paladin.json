@@ -1,0 +1,161 @@
+[
+  {
+    "id": "srd:paladin:kit:1a",
+    "kind": "equipment-option",
+    "name": "A martial weapon and shield",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:shield"
+      }
+    ],
+    "choices": [
+      {
+        "id": "srd:paladin:kit:1a:pick",
+        "name": "Martial weapon",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "allTags": [
+            "weapon",
+            "martial-weapon"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "srd:paladin:kit:1b",
+    "kind": "equipment-option",
+    "name": "2 martial weapons",
+    "source": "srd",
+    "choices": [
+      {
+        "id": "srd:paladin:kit:1b:pick",
+        "name": "Martial weapon",
+        "count": 2,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "allTags": [
+            "weapon",
+            "martial-weapon"
+          ]
+        },
+        "repeatable": true
+      }
+    ]
+  },
+  {
+    "id": "srd:paladin:kit:2a",
+    "kind": "equipment-option",
+    "name": "Javelin (×5)",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:javelin",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "id": "srd:paladin:kit:2b",
+    "kind": "equipment-option",
+    "name": "A simple melee weapon",
+    "source": "srd",
+    "choices": [
+      {
+        "id": "srd:paladin:kit:2b:pick",
+        "name": "Simple melee weapon",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "allTags": [
+            "simple-weapon",
+            "melee-weapon"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "srd:paladin:kit",
+    "kind": "equipment-option",
+    "name": "Equipment",
+    "source": "srd",
+    "text": "(a) a martial weapon and a shield or (b) two martial weapons\n(a) five javelins or (b) any simple melee weapon\n(a) a priest's pack or (b) an explorer's pack\nChain mail and a holy symbol",
+    "equipment": [
+      {
+        "item": "srd:item:chain-mail"
+      }
+    ],
+    "choices": [
+      {
+        "id": "srd:paladin:kit:pick",
+        "name": "Holy symbol",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "tags": [
+            "holy-symbol"
+          ]
+        }
+      },
+      {
+        "id": "srd:paladin:kit:group:1",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:paladin:kit:1a",
+            "srd:paladin:kit:1b"
+          ]
+        },
+        "text": "(a) a martial weapon and a shield or (b) two martial weapons"
+      },
+      {
+        "id": "srd:paladin:kit:group:2",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:paladin:kit:2a",
+            "srd:paladin:kit:2b"
+          ]
+        },
+        "text": "(a) five javelins or (b) any simple melee weapon"
+      },
+      {
+        "id": "srd:paladin:kit:group:3",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "ids": [
+            "srd:item:priests-pack",
+            "srd:item:explorers-pack"
+          ]
+        },
+        "text": "(a) a priest's pack or (b) an explorer's pack"
+      }
+    ]
+  },
+  {
+    "id": "srd:paladin:gold",
+    "kind": "equipment-option",
+    "name": "Starting gold",
+    "source": "srd",
+    "text": "5d4 × 10 gp",
+    "equipment": [
+      {
+        "gold": {
+          "dice": "5d4",
+          "multiplier": 10
+        }
+      }
+    ]
+  }
+]

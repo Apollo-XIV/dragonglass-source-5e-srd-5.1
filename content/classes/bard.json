@@ -127,6 +127,17 @@
       "1": {
         "choices": [
           {
+            "id": "srd:bard:starting-equipment",
+            "count": 1,
+            "from": {
+              "kind": "equipment-option",
+              "ids": [
+                "srd:bard:kit",
+                "srd:bard:gold"
+              ]
+            }
+          },
+          {
             "id": "srd:class:bard:skill",
             "name": "Skill Proficiency",
             "count": 3,

@@ -88,6 +88,17 @@
       "1": {
         "choices": [
           {
+            "id": "srd:barbarian:starting-equipment",
+            "count": 1,
+            "from": {
+              "kind": "equipment-option",
+              "ids": [
+                "srd:barbarian:kit",
+                "srd:barbarian:gold"
+              ]
+            }
+          },
+          {
             "id": "srd:class:barbarian:skill",
             "name": "Skill Proficiency",
             "count": 2,

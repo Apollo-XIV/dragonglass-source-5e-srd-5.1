@@ -1,0 +1,177 @@
+[
+  {
+    "id": "srd:fighter:kit:1a",
+    "kind": "equipment-option",
+    "name": "Chain mail",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:chain-mail"
+      }
+    ]
+  },
+  {
+    "id": "srd:fighter:kit:1b",
+    "kind": "equipment-option",
+    "name": "Leather armor, longbow, and arrows (20)",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:leather-armor"
+      },
+      {
+        "item": "srd:item:longbow"
+      },
+      {
+        "item": "srd:item:arrows-20"
+      }
+    ]
+  },
+  {
+    "id": "srd:fighter:kit:2a",
+    "kind": "equipment-option",
+    "name": "A martial weapon and shield",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:shield"
+      }
+    ],
+    "choices": [
+      {
+        "id": "srd:fighter:kit:2a:pick",
+        "name": "Martial weapon",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "allTags": [
+            "weapon",
+            "martial-weapon"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "srd:fighter:kit:2b",
+    "kind": "equipment-option",
+    "name": "2 martial weapons",
+    "source": "srd",
+    "choices": [
+      {
+        "id": "srd:fighter:kit:2b:pick",
+        "name": "Martial weapon",
+        "count": 2,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "allTags": [
+            "weapon",
+            "martial-weapon"
+          ]
+        },
+        "repeatable": true
+      }
+    ]
+  },
+  {
+    "id": "srd:fighter:kit:3a",
+    "kind": "equipment-option",
+    "name": "Light crossbow and crossbow bolts (20)",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:light-crossbow"
+      },
+      {
+        "item": "srd:item:crossbow-bolts-20"
+      }
+    ]
+  },
+  {
+    "id": "srd:fighter:kit:3b",
+    "kind": "equipment-option",
+    "name": "Handaxe (×2)",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:handaxe",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "srd:fighter:kit",
+    "kind": "equipment-option",
+    "name": "Equipment",
+    "source": "srd",
+    "text": "(a) chain mail or (b) leather armor, longbow, and 20 arrows\n(a) a martial weapon and a shield or (b) two martial weapons\n(a) a light crossbow and 20 bolts or (b) two handaxes\n(a) a dungeoneer's pack or (b) an explorer's pack",
+    "choices": [
+      {
+        "id": "srd:fighter:kit:group:1",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:fighter:kit:1a",
+            "srd:fighter:kit:1b"
+          ]
+        },
+        "text": "(a) chain mail or (b) leather armor, longbow, and 20 arrows"
+      },
+      {
+        "id": "srd:fighter:kit:group:2",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:fighter:kit:2a",
+            "srd:fighter:kit:2b"
+          ]
+        },
+        "text": "(a) a martial weapon and a shield or (b) two martial weapons"
+      },
+      {
+        "id": "srd:fighter:kit:group:3",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:fighter:kit:3a",
+            "srd:fighter:kit:3b"
+          ]
+        },
+        "text": "(a) a light crossbow and 20 bolts or (b) two handaxes"
+      },
+      {
+        "id": "srd:fighter:kit:group:4",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "ids": [
+            "srd:item:dungeoneers-pack",
+            "srd:item:explorers-pack"
+          ]
+        },
+        "text": "(a) a dungeoneer's pack or (b) an explorer's pack"
+      }
+    ]
+  },
+  {
+    "id": "srd:fighter:gold",
+    "kind": "equipment-option",
+    "name": "Starting gold",
+    "source": "srd",
+    "text": "5d4 × 10 gp",
+    "equipment": [
+      {
+        "gold": {
+          "dice": "5d4",
+          "multiplier": 10
+        }
+      }
+    ]
+  }
+]

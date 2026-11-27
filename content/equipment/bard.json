@@ -1,0 +1,146 @@
+[
+  {
+    "id": "srd:bard:kit:1a",
+    "kind": "equipment-option",
+    "name": "Rapier",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:rapier"
+      }
+    ]
+  },
+  {
+    "id": "srd:bard:kit:1b",
+    "kind": "equipment-option",
+    "name": "Longsword",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:longsword"
+      }
+    ]
+  },
+  {
+    "id": "srd:bard:kit:1c",
+    "kind": "equipment-option",
+    "name": "A simple weapon",
+    "source": "srd",
+    "choices": [
+      {
+        "id": "srd:bard:kit:1c:pick",
+        "name": "Simple weapon",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "allTags": [
+            "weapon",
+            "simple-weapon"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "srd:bard:kit:3a",
+    "kind": "equipment-option",
+    "name": "Lute",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:lute"
+      }
+    ]
+  },
+  {
+    "id": "srd:bard:kit:3b",
+    "kind": "equipment-option",
+    "name": "A musical instrument",
+    "source": "srd",
+    "choices": [
+      {
+        "id": "srd:bard:kit:3b:pick",
+        "name": "Musical instrument",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "tags": [
+            "musical-instrument"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "srd:bard:kit",
+    "kind": "equipment-option",
+    "name": "Equipment",
+    "source": "srd",
+    "text": "(a) a rapier, (b) a longsword, or (c) any simple weapon\n(a) a diplomat's pack or (b) an entertainer's pack\n(a) a lute or (b) any other musical instrument\nLeather armor, and a dagger",
+    "equipment": [
+      {
+        "item": "srd:item:leather-armor"
+      },
+      {
+        "item": "srd:item:dagger"
+      }
+    ],
+    "choices": [
+      {
+        "id": "srd:bard:kit:group:1",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:bard:kit:1a",
+            "srd:bard:kit:1b",
+            "srd:bard:kit:1c"
+          ]
+        },
+        "text": "(a) a rapier, (b) a longsword, or (c) any simple weapon"
+      },
+      {
+        "id": "srd:bard:kit:group:2",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "ids": [
+            "srd:item:diplomats-pack",
+            "srd:item:entertainers-pack"
+          ]
+        },
+        "text": "(a) a diplomat's pack or (b) an entertainer's pack"
+      },
+      {
+        "id": "srd:bard:kit:group:3",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:bard:kit:3a",
+            "srd:bard:kit:3b"
+          ]
+        },
+        "text": "(a) a lute or (b) any other musical instrument"
+      }
+    ]
+  },
+  {
+    "id": "srd:bard:gold",
+    "kind": "equipment-option",
+    "name": "Starting gold",
+    "source": "srd",
+    "text": "5d4 × 10 gp",
+    "equipment": [
+      {
+        "gold": {
+          "dice": "5d4",
+          "multiplier": 10
+        }
+      }
+    ]
+  }
+]

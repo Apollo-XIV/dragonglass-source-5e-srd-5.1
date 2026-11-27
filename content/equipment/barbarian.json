@@ -1,0 +1,124 @@
+[
+  {
+    "id": "srd:barbarian:kit:1a",
+    "kind": "equipment-option",
+    "name": "Greataxe",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:greataxe"
+      }
+    ]
+  },
+  {
+    "id": "srd:barbarian:kit:1b",
+    "kind": "equipment-option",
+    "name": "A martial melee weapon",
+    "source": "srd",
+    "choices": [
+      {
+        "id": "srd:barbarian:kit:1b:pick",
+        "name": "Martial melee weapon",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "allTags": [
+            "martial-weapon",
+            "melee-weapon"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "srd:barbarian:kit:2a",
+    "kind": "equipment-option",
+    "name": "Handaxe (×2)",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:handaxe",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "srd:barbarian:kit:2b",
+    "kind": "equipment-option",
+    "name": "A simple weapon",
+    "source": "srd",
+    "choices": [
+      {
+        "id": "srd:barbarian:kit:2b:pick",
+        "name": "Simple weapon",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "allTags": [
+            "weapon",
+            "simple-weapon"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "srd:barbarian:kit",
+    "kind": "equipment-option",
+    "name": "Equipment",
+    "source": "srd",
+    "text": "(a) a greataxe or (b) any martial melee weapon\n(a) two handaxes or (b) any simple weapon\nAn explorer's pack, and four javelins",
+    "equipment": [
+      {
+        "item": "srd:item:explorers-pack"
+      },
+      {
+        "item": "srd:item:javelin",
+        "quantity": 4
+      }
+    ],
+    "choices": [
+      {
+        "id": "srd:barbarian:kit:group:1",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:barbarian:kit:1a",
+            "srd:barbarian:kit:1b"
+          ]
+        },
+        "text": "(a) a greataxe or (b) any martial melee weapon"
+      },
+      {
+        "id": "srd:barbarian:kit:group:2",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:barbarian:kit:2a",
+            "srd:barbarian:kit:2b"
+          ]
+        },
+        "text": "(a) two handaxes or (b) any simple weapon"
+      }
+    ]
+  },
+  {
+    "id": "srd:barbarian:gold",
+    "kind": "equipment-option",
+    "name": "Starting gold",
+    "source": "srd",
+    "text": "2d4 × 10 gp",
+    "equipment": [
+      {
+        "gold": {
+          "dice": "2d4",
+          "multiplier": 10
+        }
+      }
+    ]
+  }
+]

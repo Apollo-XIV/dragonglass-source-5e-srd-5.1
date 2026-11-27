@@ -96,6 +96,17 @@
       "1": {
         "choices": [
           {
+            "id": "srd:cleric:starting-equipment",
+            "count": 1,
+            "from": {
+              "kind": "equipment-option",
+              "ids": [
+                "srd:cleric:kit",
+                "srd:cleric:gold"
+              ]
+            }
+          },
+          {
             "id": "srd:class:cleric:skill",
             "name": "Skill Proficiency",
             "count": 2,

@@ -1,0 +1,134 @@
+[
+  {
+    "id": "srd:druid:kit:1a",
+    "kind": "equipment-option",
+    "name": "Shield",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:shield"
+      }
+    ]
+  },
+  {
+    "id": "srd:druid:kit:1b",
+    "kind": "equipment-option",
+    "name": "A simple weapon",
+    "source": "srd",
+    "choices": [
+      {
+        "id": "srd:druid:kit:1b:pick",
+        "name": "Simple weapon",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "allTags": [
+            "weapon",
+            "simple-weapon"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "srd:druid:kit:2a",
+    "kind": "equipment-option",
+    "name": "Scimitar",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:scimitar"
+      }
+    ]
+  },
+  {
+    "id": "srd:druid:kit:2b",
+    "kind": "equipment-option",
+    "name": "A simple melee weapon",
+    "source": "srd",
+    "choices": [
+      {
+        "id": "srd:druid:kit:2b:pick",
+        "name": "Simple melee weapon",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "allTags": [
+            "simple-weapon",
+            "melee-weapon"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "srd:druid:kit",
+    "kind": "equipment-option",
+    "name": "Equipment",
+    "source": "srd",
+    "text": "(a) a wooden shield or (b) any simple weapon\n(a) a scimitar or (b) any simple melee weapon\nLeather armor, an explorer's pack, and a druidic focus",
+    "equipment": [
+      {
+        "item": "srd:item:leather-armor"
+      },
+      {
+        "item": "srd:item:explorers-pack"
+      }
+    ],
+    "choices": [
+      {
+        "id": "srd:druid:kit:pick",
+        "name": "Druidic focus",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "tags": [
+            "druidic-focus"
+          ]
+        }
+      },
+      {
+        "id": "srd:druid:kit:group:1",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:druid:kit:1a",
+            "srd:druid:kit:1b"
+          ]
+        },
+        "text": "(a) a wooden shield or (b) any simple weapon"
+      },
+      {
+        "id": "srd:druid:kit:group:2",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:druid:kit:2a",
+            "srd:druid:kit:2b"
+          ]
+        },
+        "text": "(a) a scimitar or (b) any simple melee weapon"
+      }
+    ]
+  },
+  {
+    "id": "srd:druid:gold",
+    "kind": "equipment-option",
+    "name": "Starting gold",
+    "source": "srd",
+    "text": "2d4 × 10 gp",
+    "equipment": [
+      {
+        "gold": {
+          "dice": "2d4",
+          "multiplier": 10
+        }
+      }
+    ]
+  }
+]

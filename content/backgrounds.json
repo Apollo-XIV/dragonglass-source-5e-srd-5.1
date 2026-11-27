@@ -36,6 +36,41 @@
             "standard-language"
           ]
         }
+      },
+      {
+        "id": "srd:acolyte:kit:group:1",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:acolyte:kit:1a",
+            "srd:acolyte:kit:1b"
+          ]
+        }
+      }
+    ],
+    "equipment": [
+      {
+        "item": "srd:item:holy-symbol",
+        "name": "holy symbol (a gift to you when you entered the priesthood)"
+      },
+      {
+        "item": "srd:item:sticks-of-incense",
+        "quantity": 5
+      },
+      {
+        "item": "srd:item:vestments"
+      },
+      {
+        "item": "srd:item:common-clothes"
+      },
+      {
+        "item": "srd:item:pouch"
+      },
+      {
+        "currency": {
+          "gp": 15
+        }
       }
     ]
   }

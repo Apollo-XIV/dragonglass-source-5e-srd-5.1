@@ -108,6 +108,17 @@
       "1": {
         "choices": [
           {
+            "id": "srd:monk:starting-equipment",
+            "count": 1,
+            "from": {
+              "kind": "equipment-option",
+              "ids": [
+                "srd:monk:kit",
+                "srd:monk:gold"
+              ]
+            }
+          },
+          {
             "id": "srd:class:monk:skill",
             "name": "Skill Proficiency",
             "count": 2,

@@ -191,6 +191,17 @@
       "1": {
         "choices": [
           {
+            "id": "srd:warlock:starting-equipment",
+            "count": 1,
+            "from": {
+              "kind": "equipment-option",
+              "ids": [
+                "srd:warlock:kit",
+                "srd:warlock:gold"
+              ]
+            }
+          },
+          {
             "id": "srd:class:warlock:skill",
             "name": "Skill Proficiency",
             "count": 2,

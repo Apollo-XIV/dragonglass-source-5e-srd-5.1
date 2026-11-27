@@ -1,0 +1,151 @@
+[
+  {
+    "id": "srd:warlock:kit:1a",
+    "kind": "equipment-option",
+    "name": "Light crossbow and crossbow bolts (20)",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:light-crossbow"
+      },
+      {
+        "item": "srd:item:crossbow-bolts-20"
+      }
+    ]
+  },
+  {
+    "id": "srd:warlock:kit:1b",
+    "kind": "equipment-option",
+    "name": "A simple weapon",
+    "source": "srd",
+    "choices": [
+      {
+        "id": "srd:warlock:kit:1b:pick",
+        "name": "Simple weapon",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "allTags": [
+            "weapon",
+            "simple-weapon"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "srd:warlock:kit:2a",
+    "kind": "equipment-option",
+    "name": "Component pouch",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:component-pouch"
+      }
+    ]
+  },
+  {
+    "id": "srd:warlock:kit:2b",
+    "kind": "equipment-option",
+    "name": "A arcane focus",
+    "source": "srd",
+    "choices": [
+      {
+        "id": "srd:warlock:kit:2b:pick",
+        "name": "Arcane focus",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "tags": [
+            "arcane-focus"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "srd:warlock:kit",
+    "kind": "equipment-option",
+    "name": "Equipment",
+    "source": "srd",
+    "text": "(a) a light crossbow and 20 bolts or (b) any simple weapon\n(a) a component pouch or (b) an arcane focus\n(a) a scholar's pack or (b) a dungeoneer's pack\nLeather armor, any simple weapon, and two daggers",
+    "equipment": [
+      {
+        "item": "srd:item:leather-armor"
+      },
+      {
+        "item": "srd:item:dagger",
+        "quantity": 2
+      }
+    ],
+    "choices": [
+      {
+        "id": "srd:warlock:kit:pick",
+        "name": "Simple weapon",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "allTags": [
+            "weapon",
+            "simple-weapon"
+          ]
+        }
+      },
+      {
+        "id": "srd:warlock:kit:group:1",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:warlock:kit:1a",
+            "srd:warlock:kit:1b"
+          ]
+        },
+        "text": "(a) a light crossbow and 20 bolts or (b) any simple weapon"
+      },
+      {
+        "id": "srd:warlock:kit:group:2",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:warlock:kit:2a",
+            "srd:warlock:kit:2b"
+          ]
+        },
+        "text": "(a) a component pouch or (b) an arcane focus"
+      },
+      {
+        "id": "srd:warlock:kit:group:3",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "ids": [
+            "srd:item:scholars-pack",
+            "srd:item:dungeoneers-pack"
+          ]
+        },
+        "text": "(a) a scholar's pack or (b) a dungeoneer's pack"
+      }
+    ]
+  },
+  {
+    "id": "srd:warlock:gold",
+    "kind": "equipment-option",
+    "name": "Starting gold",
+    "source": "srd",
+    "text": "4d4 × 10 gp",
+    "equipment": [
+      {
+        "gold": {
+          "dice": "4d4",
+          "multiplier": 10
+        }
+      }
+    ]
+  }
+]

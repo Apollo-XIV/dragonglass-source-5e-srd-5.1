@@ -1,0 +1,130 @@
+[
+  {
+    "id": "srd:cleric:kit:3a",
+    "kind": "equipment-option",
+    "name": "Light crossbow and crossbow bolts (20)",
+    "source": "srd",
+    "equipment": [
+      {
+        "item": "srd:item:light-crossbow"
+      },
+      {
+        "item": "srd:item:crossbow-bolts-20"
+      }
+    ]
+  },
+  {
+    "id": "srd:cleric:kit:3b",
+    "kind": "equipment-option",
+    "name": "A simple weapon",
+    "source": "srd",
+    "choices": [
+      {
+        "id": "srd:cleric:kit:3b:pick",
+        "name": "Simple weapon",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "allTags": [
+            "weapon",
+            "simple-weapon"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "srd:cleric:kit",
+    "kind": "equipment-option",
+    "name": "Equipment",
+    "source": "srd",
+    "text": "(a) a mace or (b) a warhammer (if proficient)\n(a) scale mail, (b) leather armor, or (c) chain mail (if proficient)\n(a) a light crossbow and 20 bolts or (b) any simple weapon\n(a) a priest's pack or (b) an explorer's pack\nA shield and a holy symbol",
+    "equipment": [
+      {
+        "item": "srd:item:shield"
+      }
+    ],
+    "choices": [
+      {
+        "id": "srd:cleric:kit:pick",
+        "name": "Holy symbol",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "tags": [
+            "holy-symbol"
+          ]
+        }
+      },
+      {
+        "id": "srd:cleric:kit:group:1",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "ids": [
+            "srd:item:mace",
+            "srd:item:warhammer"
+          ]
+        },
+        "text": "(a) a mace or (b) a warhammer (if proficient)"
+      },
+      {
+        "id": "srd:cleric:kit:group:2",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "ids": [
+            "srd:item:scale-mail",
+            "srd:item:leather-armor",
+            "srd:item:chain-mail"
+          ]
+        },
+        "text": "(a) scale mail, (b) leather armor, or (c) chain mail (if proficient)"
+      },
+      {
+        "id": "srd:cleric:kit:group:3",
+        "count": 1,
+        "from": {
+          "kind": "equipment-option",
+          "ids": [
+            "srd:cleric:kit:3a",
+            "srd:cleric:kit:3b"
+          ]
+        },
+        "text": "(a) a light crossbow and 20 bolts or (b) any simple weapon"
+      },
+      {
+        "id": "srd:cleric:kit:group:4",
+        "count": 1,
+        "to": "inventory",
+        "from": {
+          "kind": "item",
+          "ids": [
+            "srd:item:priests-pack",
+            "srd:item:explorers-pack"
+          ]
+        },
+        "text": "(a) a priest's pack or (b) an explorer's pack"
+      }
+    ]
+  },
+  {
+    "id": "srd:cleric:gold",
+    "kind": "equipment-option",
+    "name": "Starting gold",
+    "source": "srd",
+    "text": "5d4 × 10 gp",
+    "equipment": [
+      {
+        "gold": {
+          "dice": "5d4",
+          "multiplier": 10
+        }
+      }
+    ]
+  }
+]

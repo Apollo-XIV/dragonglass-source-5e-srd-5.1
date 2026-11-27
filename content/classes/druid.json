@@ -97,12 +97,18 @@
     },
     "levels": {
       "1": {
-        "grants": [
-          "srd:tool:herbalism-kit",
-          "srd:druid:druidic",
-          "srd:druid:spellcasting"
-        ],
         "choices": [
+          {
+            "id": "srd:druid:starting-equipment",
+            "count": 1,
+            "from": {
+              "kind": "equipment-option",
+              "ids": [
+                "srd:druid:kit",
+                "srd:druid:gold"
+              ]
+            }
+          },
           {
             "id": "srd:class:druid:skill",
             "name": "Skill Proficiency",
@@ -120,6 +126,11 @@
               ]
             }
           }
+        ],
+        "grants": [
+          "srd:tool:herbalism-kit",
+          "srd:druid:druidic",
+          "srd:druid:spellcasting"
         ],
         "modifiers": [
           {
