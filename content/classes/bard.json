@@ -75,7 +75,11 @@
       "type": "known",
       "list": "bard-spell",
       "cantrips": "@table(bard, cantrips-known)",
-      "known": "@table(bard, spells-known)"
+      "known": "@table(bard, spells-known)",
+      "swap": {
+        "on": "level-up",
+        "spells": 1
+      }
     },
     "tables": {
       "cantrips-known": [

@@ -30,7 +30,11 @@
       "type": "known",
       "list": "sorcerer-spell",
       "cantrips": "@table(sorcerer, cantrips-known)",
-      "known": "@table(sorcerer, spells-known)"
+      "known": "@table(sorcerer, spells-known)",
+      "swap": {
+        "on": "level-up",
+        "spells": 1
+      }
     },
     "tables": {
       "sorcery-points": [

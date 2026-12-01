@@ -54,7 +54,10 @@
       "type": "prepared",
       "list": "paladin-spell",
       "startsAt": 2,
-      "prepared": "floor(@level(paladin) / 2) + @abilities.cha.mod"
+      "prepared": "floor(@level(paladin) / 2) + @abilities.cha.mod",
+      "swap": {
+        "on": "long-rest"
+      }
     },
     "levels": {
       "1": {

@@ -44,7 +44,10 @@
       "type": "prepared",
       "list": "cleric-spell",
       "cantrips": "@table(cleric, cantrips-known)",
-      "prepared": "@level(cleric) + @abilities.wis.mod"
+      "prepared": "@level(cleric) + @abilities.wis.mod",
+      "swap": {
+        "on": "long-rest"
+      }
     },
     "tables": {
       "cantrips-known": [

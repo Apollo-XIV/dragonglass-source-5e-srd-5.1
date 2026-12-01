@@ -73,7 +73,11 @@
             9
           ]
         }
-      ]
+      ],
+      "swap": {
+        "on": "level-up",
+        "spells": 1
+      }
     },
     "tables": {
       "cantrips-known": [

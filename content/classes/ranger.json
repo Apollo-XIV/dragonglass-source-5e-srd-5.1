@@ -71,7 +71,11 @@
       "type": "known",
       "list": "ranger-spell",
       "startsAt": 2,
-      "known": "@table(ranger, spells-known)"
+      "known": "@table(ranger, spells-known)",
+      "swap": {
+        "on": "level-up",
+        "spells": 1
+      }
     },
     "tables": {
       "spells-known": [

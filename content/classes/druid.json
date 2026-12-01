@@ -47,7 +47,10 @@
       "type": "prepared",
       "list": "druid-spell",
       "cantrips": "@table(druid, cantrips-known)",
-      "prepared": "@level(druid) + @abilities.wis.mod"
+      "prepared": "@level(druid) + @abilities.wis.mod",
+      "swap": {
+        "on": "long-rest"
+      }
     },
     "tables": {
       "cantrips-known": [
