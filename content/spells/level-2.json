@@ -359,7 +359,12 @@
         "activation": "bonus-action",
         "range": "Self",
         "damage": "2d6",
-        "damageType": "radiant"
+        "damageType": "radiant",
+        "scaling": {
+          "slot": {
+            "damage": "1d6"
+          }
+        }
       }
     ]
   },
@@ -737,7 +742,13 @@
           "type": "melee-spell"
         },
         "damage": "3d6",
-        "damageType": "fire"
+        "damageType": "fire",
+        "scaling": {
+          "slot": {
+            "damage": "1d6",
+            "every": 2
+          }
+        }
       }
     ]
   },
@@ -780,7 +791,12 @@
           "ability": "dex"
         },
         "damage": "2d6",
-        "damageType": "fire"
+        "damageType": "fire",
+        "scaling": {
+          "slot": {
+            "damage": "1d6"
+          }
+        }
       }
     ]
   },
@@ -894,7 +910,12 @@
           "ability": "con"
         },
         "damage": "2d8",
-        "damageType": "fire"
+        "damageType": "fire",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        }
       }
     ]
   },
@@ -1295,7 +1316,12 @@
           "ability": "con"
         },
         "damage": "2d10",
-        "damageType": "radiant"
+        "damageType": "radiant",
+        "scaling": {
+          "slot": {
+            "damage": "1d10"
+          }
+        }
       }
     ]
   },
@@ -1361,7 +1387,12 @@
         "name": "Prayer of Healing",
         "activation": "minute",
         "range": "30 feet",
-        "heal": "2d8 + @spellcasting.mod"
+        "heal": "2d8 + @spellcasting.mod",
+        "scaling": {
+          "slot": {
+            "heal": "1d8"
+          }
+        }
       }
     ]
   },
@@ -1576,7 +1607,12 @@
           "ability": "con"
         },
         "damage": "3d8",
-        "damageType": "thunder"
+        "damageType": "thunder",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        }
       }
     ]
   },
@@ -1716,6 +1752,14 @@
         "range": "60 feet",
         "attack": {
           "type": "melee-spell"
+        },
+        "damage": "1d8 + @spellcasting.mod",
+        "damageType": "force",
+        "scaling": {
+          "slot": {
+            "damage": "1d8",
+            "every": 2
+          }
         }
       }
     ]

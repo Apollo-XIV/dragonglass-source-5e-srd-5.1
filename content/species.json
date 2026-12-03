@@ -1182,7 +1182,7 @@
                 "amount": "all"
               }
             ],
-            "notes": "Cast at 2nd level."
+            "castAt": 2
           }
         ]
       },

@@ -88,7 +88,12 @@
         },
         "damage": "4d8",
         "damageType": "force",
-        "notes": "Also deals bludgeoning damage; see the description."
+        "notes": "Also deals bludgeoning damage; see the description.",
+        "scaling": {
+          "slot": {
+            "damage": "2d8"
+          }
+        }
       }
     ]
   },
@@ -153,7 +158,12 @@
           "ability": "con"
         },
         "damage": "5d8",
-        "damageType": "poison"
+        "damageType": "poison",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        }
       }
     ]
   },
@@ -245,7 +255,12 @@
           "ability": "con"
         },
         "damage": "8d8",
-        "damageType": "cold"
+        "damageType": "cold",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        }
       }
     ]
   },
@@ -533,7 +548,12 @@
           "ability": "dex"
         },
         "damage": "4d6",
-        "damageType": "fire"
+        "damageType": "fire",
+        "scaling": {
+          "slot": {
+            "damage": "1d6"
+          }
+        }
       },
       {
         "id": "cast-radiant",
@@ -728,7 +748,12 @@
           "ability": "con"
         },
         "damage": "4d10",
-        "damageType": "piercing"
+        "damageType": "piercing",
+        "scaling": {
+          "slot": {
+            "damage": "1d10"
+          }
+        }
       }
     ]
   },
@@ -790,7 +815,12 @@
         "name": "Mass Cure Wounds",
         "activation": "action",
         "range": "60 feet",
-        "heal": "3d8 + @spellcasting.mod"
+        "heal": "3d8 + @spellcasting.mod",
+        "scaling": {
+          "slot": {
+            "heal": "1d8"
+          }
+        }
       }
     ]
   },

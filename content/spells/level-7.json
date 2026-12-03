@@ -94,7 +94,12 @@
           "ability": "dex"
         },
         "damage": "12d6",
-        "damageType": "fire"
+        "damageType": "fire",
+        "scaling": {
+          "slot": {
+            "damage": "1d6"
+          }
+        }
       }
     ]
   },

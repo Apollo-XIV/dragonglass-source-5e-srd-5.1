@@ -144,7 +144,12 @@
           "ability": "con"
         },
         "damage": "8d8",
-        "damageType": "necrotic"
+        "damageType": "necrotic",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        }
       }
     ]
   },
@@ -741,7 +746,12 @@
           "ability": "dex"
         },
         "damage": "2d8",
-        "damageType": "bludgeoning"
+        "damageType": "bludgeoning",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        }
       },
       {
         "id": "cast-cold",
@@ -823,7 +833,12 @@
           "ability": "wis"
         },
         "damage": "4d10",
-        "damageType": "psychic"
+        "damageType": "psychic",
+        "scaling": {
+          "slot": {
+            "damage": "1d10"
+          }
+        }
       }
     ]
   },
@@ -1049,7 +1064,12 @@
           "ability": "dex"
         },
         "damage": "5d8",
-        "damageType": "fire"
+        "damageType": "fire",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        }
       }
     ]
   }

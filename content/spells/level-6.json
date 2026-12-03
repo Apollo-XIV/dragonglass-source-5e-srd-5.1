@@ -109,7 +109,12 @@
           "ability": "con"
         },
         "damage": "8d6",
-        "damageType": "necrotic"
+        "damageType": "necrotic",
+        "scaling": {
+          "slot": {
+            "damage": "2d6"
+          }
+        }
       }
     ]
   },
@@ -222,7 +227,12 @@
           "ability": "dex"
         },
         "damage": "10d6 + 40",
-        "damageType": "force"
+        "damageType": "force",
+        "scaling": {
+          "slot": {
+            "damage": "3d6"
+          }
+        }
       }
     ]
   },
@@ -384,7 +394,12 @@
           "ability": "con"
         },
         "damage": "10d6",
-        "damageType": "cold"
+        "damageType": "cold",
+        "scaling": {
+          "slot": {
+            "damage": "1d6"
+          }
+        }
       }
     ]
   },
@@ -862,7 +877,12 @@
         },
         "damage": "10d6",
         "damageType": "cold",
-        "notes": "The spell also calls for a Constitution saving throw."
+        "notes": "The spell also calls for a Constitution saving throw.",
+        "scaling": {
+          "slot": {
+            "damage": "2d6"
+          }
+        }
       },
       {
         "id": "cast-cold-5d6",
@@ -874,7 +894,12 @@
         },
         "damage": "5d6",
         "damageType": "cold",
-        "notes": "The spell also calls for a Constitution saving throw."
+        "notes": "The spell also calls for a Constitution saving throw.",
+        "scaling": {
+          "slot": {
+            "damage": "1d6"
+          }
+        }
       }
     ]
   },
@@ -912,7 +937,12 @@
           "ability": "dex"
         },
         "damage": "7d8",
-        "damageType": "piercing"
+        "damageType": "piercing",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        }
       },
       {
         "id": "cast-slashing",
