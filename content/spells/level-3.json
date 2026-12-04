@@ -530,6 +530,16 @@
         "range": "Touch",
         "save": {
           "ability": "dex"
+        },
+        "damage": "5d8",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
         }
       }
     ]

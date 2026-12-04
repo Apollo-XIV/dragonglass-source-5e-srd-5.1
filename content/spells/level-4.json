@@ -63,6 +63,16 @@
         "range": "60 feet",
         "save": {
           "ability": "cha"
+        },
+        "targets": 1,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
         }
       }
     ]

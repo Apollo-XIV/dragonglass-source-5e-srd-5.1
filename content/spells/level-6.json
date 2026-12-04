@@ -519,7 +519,16 @@
         "name": "Heal",
         "activation": "action",
         "range": "60 feet",
-        "heal": "70"
+        "heal": "70",
+        "scaling": {
+          "slot": {
+            "heal": "10"
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
       }
     ]
   },
