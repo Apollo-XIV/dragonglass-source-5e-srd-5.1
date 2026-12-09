@@ -79,6 +79,7 @@
     "text": "When you choose this domain at 1st level, you gain proficiency with heavy armor.",
     "modifiers": [
       {
+        "key": "proficiencies.armor.include",
         "target": "proficiencies.armor",
         "op": "include",
         "value": [

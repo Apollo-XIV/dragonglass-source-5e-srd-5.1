@@ -6,6 +6,7 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:book#prayer-book",
         "item": "srd:item:book",
         "name": "prayer book"
       }
@@ -18,6 +19,7 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:prayer-wheel",
         "item": "srd:item:prayer-wheel"
       }
     ]

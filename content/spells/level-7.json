@@ -530,6 +530,7 @@
         "duration": "until you finish a long rest",
         "modifiers": [
           {
+            "key": "attacks.all.disadvantage",
             "target": "attacks.all",
             "op": "disadvantage",
             "when": {
@@ -537,6 +538,7 @@
             }
           },
           {
+            "key": "checks.all.disadvantage",
             "target": "checks.all",
             "op": "disadvantage",
             "when": {
@@ -544,6 +546,7 @@
             }
           },
           {
+            "key": "saves.all.disadvantage",
             "target": "saves.all",
             "op": "disadvantage",
             "when": {

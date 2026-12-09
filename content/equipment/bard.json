@@ -6,6 +6,7 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:rapier",
         "item": "srd:item:rapier"
       }
     ]
@@ -17,6 +18,7 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:longsword",
         "item": "srd:item:longsword"
       }
     ]
@@ -49,6 +51,7 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:lute",
         "item": "srd:item:lute"
       }
     ]
@@ -81,9 +84,11 @@
     "text": "(a) a rapier, (b) a longsword, or (c) any simple weapon\n(a) a diplomat's pack or (b) an entertainer's pack\n(a) a lute or (b) any other musical instrument\nLeather armor, and a dagger",
     "equipment": [
       {
+        "key": "srd:item:leather-armor",
         "item": "srd:item:leather-armor"
       },
       {
+        "key": "srd:item:dagger",
         "item": "srd:item:dagger"
       }
     ],
@@ -136,6 +141,7 @@
     "text": "5d4 × 10 gp",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "dice": "5d4",
           "multiplier": 10

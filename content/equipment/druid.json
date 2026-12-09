@@ -6,6 +6,7 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:shield",
         "item": "srd:item:shield"
       }
     ]
@@ -38,6 +39,7 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:scimitar",
         "item": "srd:item:scimitar"
       }
     ]
@@ -71,9 +73,11 @@
     "text": "(a) a wooden shield or (b) any simple weapon\n(a) a scimitar or (b) any simple melee weapon\nLeather armor, an explorer's pack, and a druidic focus",
     "equipment": [
       {
+        "key": "srd:item:leather-armor",
         "item": "srd:item:leather-armor"
       },
       {
+        "key": "srd:item:explorers-pack",
         "item": "srd:item:explorers-pack"
       }
     ],
@@ -124,6 +128,7 @@
     "text": "2d4 × 10 gp",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "dice": "2d4",
           "multiplier": 10

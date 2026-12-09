@@ -11,6 +11,7 @@
     "text": "Beginning at 1st level, while you are wearing no armor and not wielding a shield, your AC equals 10 + your Dexterity modifier + your Wisdom modifier.",
     "modifiers": [
       {
+        "key": "ac.base",
         "target": "ac",
         "op": "base",
         "value": "10 + @abilities.dex.mod + @abilities.wis.mod",
@@ -167,6 +168,7 @@
     "text": "Starting at 2nd level, your speed increases by 10 feet while you are not wearing armor or wielding a shield. This bonus increases when you reach certain monk levels, as shown in the Monk table.\n\nAt 9th level, you gain the ability to move along vertical surfaces and across liquids on your turn without falling during the move.",
     "modifiers": [
       {
+        "key": "speed.walk.add",
         "target": "speed.walk",
         "op": "add",
         "value": 10,
@@ -378,6 +380,7 @@
     ],
     "modifiers": [
       {
+        "key": "saves.all.proficiency",
         "target": "saves.all",
         "op": "proficiency",
         "value": "proficient",
@@ -428,6 +431,7 @@
         "duration": "1 minute",
         "modifiers": [
           {
+            "key": "resistances.include",
             "target": "resistances",
             "op": "include",
             "value": [

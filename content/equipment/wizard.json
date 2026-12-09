@@ -6,6 +6,7 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:component-pouch",
         "item": "srd:item:component-pouch"
       }
     ]
@@ -38,6 +39,7 @@
     "text": "(a) a quarterstaff or (b) a dagger\n(a) a component pouch or (b) an arcane focus\n(a) a scholar's pack or (b) an explorer's pack\nA spellbook",
     "equipment": [
       {
+        "key": "srd:item:spellbook",
         "item": "srd:item:spellbook"
       }
     ],
@@ -90,6 +92,7 @@
     "text": "4d4 × 10 gp",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "dice": "4d4",
           "multiplier": 10

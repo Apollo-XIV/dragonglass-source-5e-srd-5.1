@@ -48,6 +48,7 @@
         "duration": "1 minute",
         "modifiers": [
           {
+            "key": "damage.melee.add",
             "target": "damage.melee",
             "op": "add",
             "value": "@table(barbarian, rage-damage)",
@@ -57,6 +58,7 @@
             }
           },
           {
+            "key": "resistances.include",
             "target": "resistances",
             "op": "include",
             "value": [
@@ -66,10 +68,12 @@
             ]
           },
           {
+            "key": "checks.str.advantage",
             "target": "checks.str",
             "op": "advantage"
           },
           {
+            "key": "saves.str.advantage",
             "target": "saves.str",
             "op": "advantage"
           }
@@ -93,6 +97,7 @@
     "text": "While you are not wearing any armor, your Armor Class equals 10 + your Dexterity modifier + your Constitution modifier. You can use a shield and still gain this benefit.",
     "modifiers": [
       {
+        "key": "ac.base",
         "target": "ac",
         "op": "base",
         "value": "10 + @abilities.dex.mod + @abilities.con.mod",
@@ -160,6 +165,7 @@
     "text": "Starting at 5th level, your speed increases by 10 feet while you aren't wearing heavy armor.",
     "modifiers": [
       {
+        "key": "speed.walk.add",
         "target": "speed.walk",
         "op": "add",
         "value": 10,
@@ -186,6 +192,7 @@
     "text": "By 7th level, your instincts are so honed that you have advantage on initiative rolls.\n\nAdditionally, if you are surprised at the beginning of combat and aren't incapacitated, you can act normally on your first turn, but only if you enter your rage before doing anything else on that turn.",
     "modifiers": [
       {
+        "key": "initiative.advantage",
         "target": "initiative",
         "op": "advantage",
         "provenance": {

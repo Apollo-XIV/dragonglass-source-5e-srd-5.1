@@ -137,6 +137,7 @@
         "name": "Hide in Plain Sight",
         "modifiers": [
           {
+            "key": "skills.stealth.add",
             "target": "skills.stealth",
             "op": "add",
             "value": 10

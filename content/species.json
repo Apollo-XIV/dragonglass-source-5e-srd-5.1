@@ -105,16 +105,19 @@
     ],
     "modifiers": [
       {
+        "key": "abilities.str.score.add",
         "target": "abilities.str.score",
         "op": "add",
         "value": 2
       },
       {
+        "key": "abilities.cha.score.add",
         "target": "abilities.cha.score",
         "op": "add",
         "value": 1
       },
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 30
@@ -144,6 +147,7 @@
     "page": "PHB 18",
     "modifiers": [
       {
+        "key": "saves.all.advantage",
         "target": "saves.all",
         "op": "advantage",
         "when": {
@@ -205,6 +209,7 @@
     "page": "PHB 18",
     "modifiers": [
       {
+        "key": "skills.history.proficiency",
         "target": "skills.history",
         "op": "proficiency",
         "value": "expertise",
@@ -240,11 +245,13 @@
     ],
     "modifiers": [
       {
+        "key": "abilities.con.score.add",
         "target": "abilities.con.score",
         "op": "add",
         "value": 2
       },
       {
+        "key": "proficiencies.weapon.include",
         "target": "proficiencies.weapon",
         "op": "include",
         "value": [
@@ -255,16 +262,19 @@
         ]
       },
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 25
       },
       {
+        "key": "senses.darkvision.base",
         "target": "senses.darkvision",
         "op": "base",
         "value": 60
       },
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -298,6 +308,7 @@
     "page": "PHB 20",
     "modifiers": [
       {
+        "key": "hp.max.add",
         "target": "hp.max",
         "op": "add",
         "value": "@level",
@@ -322,6 +333,7 @@
     "page": "PHB 20",
     "modifiers": [
       {
+        "key": "abilities.wis.score.add",
         "target": "abilities.wis.score",
         "op": "add",
         "value": 1
@@ -365,6 +377,7 @@
     "page": "PHB 21",
     "modifiers": [
       {
+        "key": "saves.all.advantage",
         "target": "saves.all",
         "op": "advantage",
         "when": {
@@ -411,16 +424,19 @@
     ],
     "modifiers": [
       {
+        "key": "abilities.dex.score.add",
         "target": "abilities.dex.score",
         "op": "add",
         "value": 2
       },
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 30
       },
       {
+        "key": "senses.darkvision.base",
         "target": "senses.darkvision",
         "op": "base",
         "value": 60
@@ -521,11 +537,13 @@
     ],
     "modifiers": [
       {
+        "key": "abilities.int.score.add",
         "target": "abilities.int.score",
         "op": "add",
         "value": 1
       },
       {
+        "key": "proficiencies.weapon.include",
         "target": "proficiencies.weapon",
         "op": "include",
         "value": [
@@ -536,6 +554,7 @@
         ]
       },
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 30
@@ -583,16 +602,19 @@
     ],
     "modifiers": [
       {
+        "key": "abilities.int.score.add",
         "target": "abilities.int.score",
         "op": "add",
         "value": 2
       },
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 25
       },
       {
+        "key": "senses.darkvision.base",
         "target": "senses.darkvision",
         "op": "base",
         "value": 60
@@ -653,6 +675,7 @@
     ],
     "modifiers": [
       {
+        "key": "abilities.con.score.add",
         "target": "abilities.con.score",
         "op": "add",
         "value": 1
@@ -682,6 +705,7 @@
     "page": "PHB 38",
     "modifiers": [
       {
+        "key": "saves.all.advantage",
         "target": "saves.all",
         "op": "advantage",
         "when": {
@@ -764,16 +788,19 @@
     ],
     "modifiers": [
       {
+        "key": "abilities.cha.score.add",
         "target": "abilities.cha.score",
         "op": "add",
         "value": 2
       },
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 30
       },
       {
+        "key": "senses.darkvision.base",
         "target": "senses.darkvision",
         "op": "base",
         "value": 60
@@ -877,21 +904,25 @@
     ],
     "modifiers": [
       {
+        "key": "abilities.str.score.add",
         "target": "abilities.str.score",
         "op": "add",
         "value": 2
       },
       {
+        "key": "abilities.con.score.add",
         "target": "abilities.con.score",
         "op": "add",
         "value": 1
       },
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 30
       },
       {
+        "key": "senses.darkvision.base",
         "target": "senses.darkvision",
         "op": "base",
         "value": 60
@@ -921,6 +952,7 @@
     "page": "PHB 26",
     "modifiers": [
       {
+        "key": "saves.all.advantage",
         "target": "saves.all",
         "op": "advantage",
         "when": {
@@ -965,11 +997,13 @@
     ],
     "modifiers": [
       {
+        "key": "abilities.dex.score.add",
         "target": "abilities.dex.score",
         "op": "add",
         "value": 2
       },
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 25
@@ -1014,6 +1048,7 @@
     "page": "PHB 28",
     "modifiers": [
       {
+        "key": "abilities.cha.score.add",
         "target": "abilities.cha.score",
         "op": "add",
         "value": 1
@@ -1052,36 +1087,43 @@
     ],
     "modifiers": [
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 30
       },
       {
+        "key": "abilities.str.score.add",
         "target": "abilities.str.score",
         "op": "add",
         "value": 1
       },
       {
+        "key": "abilities.dex.score.add",
         "target": "abilities.dex.score",
         "op": "add",
         "value": 1
       },
       {
+        "key": "abilities.con.score.add",
         "target": "abilities.con.score",
         "op": "add",
         "value": 1
       },
       {
+        "key": "abilities.int.score.add",
         "target": "abilities.int.score",
         "op": "add",
         "value": 1
       },
       {
+        "key": "abilities.wis.score.add",
         "target": "abilities.wis.score",
         "op": "add",
         "value": 1
       },
       {
+        "key": "abilities.cha.score.add",
         "target": "abilities.cha.score",
         "op": "add",
         "value": 1
@@ -1142,26 +1184,31 @@
     ],
     "modifiers": [
       {
+        "key": "abilities.int.score.add",
         "target": "abilities.int.score",
         "op": "add",
         "value": 1
       },
       {
+        "key": "abilities.cha.score.add",
         "target": "abilities.cha.score",
         "op": "add",
         "value": 2
       },
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 30
       },
       {
+        "key": "senses.darkvision.base",
         "target": "senses.darkvision",
         "op": "base",
         "value": 60
       },
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [

@@ -12,6 +12,7 @@
     "page": "PHB 72",
     "modifiers": [
       {
+        "key": "attacks.ranged.add",
         "target": "attacks.ranged",
         "op": "add",
         "value": 2,
@@ -36,6 +37,7 @@
     "page": "PHB 72",
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1,
@@ -65,6 +67,7 @@
     "page": "PHB 72",
     "modifiers": [
       {
+        "key": "damage.melee.add",
         "target": "damage.melee",
         "op": "add",
         "value": 2,

@@ -6,6 +6,7 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:greataxe",
         "item": "srd:item:greataxe"
       }
     ]
@@ -38,6 +39,7 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:handaxe",
         "item": "srd:item:handaxe",
         "quantity": 2
       }
@@ -72,9 +74,11 @@
     "text": "(a) a greataxe or (b) any martial melee weapon\n(a) two handaxes or (b) any simple weapon\nAn explorer's pack, and four javelins",
     "equipment": [
       {
+        "key": "srd:item:explorers-pack",
         "item": "srd:item:explorers-pack"
       },
       {
+        "key": "srd:item:javelin",
         "item": "srd:item:javelin",
         "quantity": 4
       }
@@ -114,6 +118,7 @@
     "text": "2d4 × 10 gp",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "dice": "2d4",
           "multiplier": 10

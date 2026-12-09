@@ -51,23 +51,29 @@
     ],
     "equipment": [
       {
+        "key": "srd:item:holy-symbol#holy-symbol-(a-gift-to-you-when-you-entered-the-priesthood)",
         "item": "srd:item:holy-symbol",
         "name": "holy symbol (a gift to you when you entered the priesthood)"
       },
       {
+        "key": "srd:item:sticks-of-incense",
         "item": "srd:item:sticks-of-incense",
         "quantity": 5
       },
       {
+        "key": "srd:item:vestments",
         "item": "srd:item:vestments"
       },
       {
+        "key": "srd:item:common-clothes",
         "item": "srd:item:common-clothes"
       },
       {
+        "key": "srd:item:pouch",
         "item": "srd:item:pouch"
       },
       {
+        "key": "currency",
         "currency": {
           "gp": 15
         }

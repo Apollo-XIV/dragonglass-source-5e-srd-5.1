@@ -189,6 +189,7 @@
     "page": "PHB 110",
     "modifiers": [
       {
+        "key": "senses.darkvision.base",
         "target": "senses.darkvision",
         "op": "base",
         "value": 120,

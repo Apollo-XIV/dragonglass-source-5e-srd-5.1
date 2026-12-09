@@ -15,6 +15,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "spellcasting.all.attack.add",
         "target": "spellcasting.all.attack",
         "op": "add",
         "value": 1
@@ -38,6 +39,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "spellcasting.all.attack.add",
         "target": "spellcasting.all.attack",
         "op": "add",
         "value": 2
@@ -61,6 +63,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "spellcasting.all.attack.add",
         "target": "spellcasting.all.attack",
         "op": "add",
         "value": 3
@@ -84,6 +87,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "abilities.con.score.base",
         "target": "abilities.con.score",
         "op": "base",
         "value": 19
@@ -140,6 +144,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 2,
@@ -209,6 +214,7 @@
     },
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -216,6 +222,7 @@
         ]
       },
       {
+        "key": "vulnerabilities.include",
         "target": "vulnerabilities",
         "op": "include",
         "value": [
@@ -249,6 +256,7 @@
     },
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -256,6 +264,7 @@
         ]
       },
       {
+        "key": "vulnerabilities.include",
         "target": "vulnerabilities",
         "op": "include",
         "value": [
@@ -289,6 +298,7 @@
     },
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -296,6 +306,7 @@
         ]
       },
       {
+        "key": "vulnerabilities.include",
         "target": "vulnerabilities",
         "op": "include",
         "value": [
@@ -323,12 +334,14 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 2,
         "stackKey": "shield"
       },
       {
+        "key": "ac.add.2",
         "target": "ac",
         "op": "add",
         "value": 2
@@ -457,6 +470,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "abilities.str.score.base",
         "target": "abilities.str.score",
         "op": "base",
         "value": 27
@@ -479,6 +493,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -486,11 +501,13 @@
         ]
       },
       {
+        "key": "abilities.con.score.add",
         "target": "abilities.con.score",
         "op": "add",
         "value": 2
       },
       {
+        "key": "saves.all.advantage",
         "target": "saves.all",
         "op": "advantage",
         "when": {
@@ -519,6 +536,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "abilities.str.score.base",
         "target": "abilities.str.score",
         "op": "base",
         "value": 25
@@ -541,6 +559,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "abilities.str.score.base",
         "target": "abilities.str.score",
         "op": "base",
         "value": 23
@@ -563,6 +582,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "abilities.str.score.base",
         "target": "abilities.str.score",
         "op": "base",
         "value": 21
@@ -585,6 +605,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "abilities.str.score.base",
         "target": "abilities.str.score",
         "op": "base",
         "value": 23
@@ -607,6 +628,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "abilities.str.score.base",
         "target": "abilities.str.score",
         "op": "base",
         "value": 29
@@ -637,11 +659,13 @@
     },
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1
       },
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -674,11 +698,13 @@
     },
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1
       },
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -732,6 +758,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "speed.walk.multiply",
         "target": "speed.walk",
         "op": "multiply",
         "value": 2
@@ -754,6 +781,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 30
@@ -776,6 +804,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -815,11 +844,13 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "damage.srd:item:bracers-of-archery.add",
         "target": "damage.srd:item:bracers-of-archery",
         "op": "add",
         "value": 2
       },
       {
+        "key": "proficiencies.weapon.include",
         "target": "proficiencies.weapon",
         "op": "include",
         "value": [
@@ -849,6 +880,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 2
@@ -879,11 +911,13 @@
     },
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1
       },
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -931,11 +965,13 @@
     },
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1
       },
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -960,6 +996,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -1128,6 +1165,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -1135,6 +1173,7 @@
         ]
       },
       {
+        "key": "speed.climb.base",
         "target": "speed.climb",
         "op": "base",
         "value": "@speed.walk"
@@ -1187,11 +1226,13 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1
       },
       {
+        "key": "saves.all.add",
         "target": "saves.all",
         "op": "add",
         "value": 1
@@ -1215,6 +1256,7 @@
     "text": "While wearing this cloak, you have advantage on Dexterity (Stealth) checks. In an area of dim light or darkness, you can grip the edges of the cloak with both hands and use it to fly at a speed of 40 feet. If you ever fail to grip the cloak's edges while flying in this way, or if you are no longer in dim light or darkness, you lose this flying speed.\n\nWhile wearing the cloak in an area of dim light or darkness, you can use your action to cast polymorph on yourself, transforming into a bat. While you are in the form of the bat, you retain your Intelligence, Wisdom, and Charisma scores. The cloak can't be used this way again until the next dawn.",
     "modifiers": [
       {
+        "key": "skills.stealth.advantage",
         "target": "skills.stealth",
         "op": "advantage",
         "provenance": {
@@ -1238,6 +1280,7 @@
     "rarity": "uncommon",
     "modifiers": [
       {
+        "key": "speed.swim.base",
         "target": "speed.swim",
         "op": "base",
         "value": 60
@@ -1268,11 +1311,13 @@
     },
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1
       },
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -1377,11 +1422,13 @@
     },
     "modifiers": [
       {
+        "key": "attacks.srd:item:dagger-of-venom.add",
         "target": "attacks.srd:item:dagger-of-venom",
         "op": "add",
         "value": 1
       },
       {
+        "key": "damage.srd:item:dagger-of-venom.add",
         "target": "damage.srd:item:dagger-of-venom",
         "op": "add",
         "value": 1
@@ -1472,11 +1519,13 @@
     "rarity": "legendary",
     "modifiers": [
       {
+        "key": "abilities.count.score.add",
         "target": "abilities.count.score",
         "op": "add",
         "value": 1
       },
       {
+        "key": "abilities.amount.score.add",
         "target": "abilities.amount.score",
         "op": "add",
         "value": 2
@@ -1507,21 +1556,25 @@
     },
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1
       },
       {
+        "key": "attacks.srd:item:demon-armor.add",
         "target": "attacks.srd:item:demon-armor",
         "op": "add",
         "value": 1
       },
       {
+        "key": "damage.srd:item:demon-armor.add",
         "target": "damage.srd:item:demon-armor",
         "op": "add",
         "value": 1
       },
       {
+        "key": "attacks.all.disadvantage",
         "target": "attacks.all",
         "op": "disadvantage",
         "when": {
@@ -1533,6 +1586,7 @@
         }
       },
       {
+        "key": "saves.all.disadvantage",
         "target": "saves.all",
         "op": "disadvantage",
         "when": {
@@ -1584,6 +1638,7 @@
     },
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1
@@ -1655,6 +1710,7 @@
     },
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 2
@@ -1690,11 +1746,13 @@
     },
     "modifiers": [
       {
+        "key": "attacks.srd:item:dwarven-thrower.add",
         "target": "attacks.srd:item:dwarven-thrower",
         "op": "add",
         "value": 3
       },
       {
+        "key": "damage.srd:item:dwarven-thrower.add",
         "target": "damage.srd:item:dwarven-thrower",
         "op": "add",
         "value": 3
@@ -1810,6 +1868,7 @@
     },
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1
@@ -2139,6 +2198,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "abilities.str.score.base",
         "target": "abilities.str.score",
         "op": "base",
         "value": 19
@@ -2218,6 +2278,7 @@
         "duration": "10 minutes",
         "modifiers": [
           {
+            "key": "senses.truesight.set",
             "target": "senses.truesight",
             "op": "set",
             "value": 120,
@@ -2253,6 +2314,7 @@
     },
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1
@@ -2291,6 +2353,7 @@
     "text": "While wearing these gloves, climbing and swimming don't cost you extra movement, and you gain a +5 bonus to Strength (Athletics) checks made to climb or swim.",
     "modifiers": [
       {
+        "key": "skills.athletics.add",
         "target": "skills.athletics",
         "op": "add",
         "value": 5,
@@ -2341,11 +2404,13 @@
     },
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1
       },
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -2378,11 +2443,13 @@
     },
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1
       },
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -2418,16 +2485,19 @@
     },
     "modifiers": [
       {
+        "key": "attacks.srd:item:hammer-of-thunderbolts.add",
         "target": "attacks.srd:item:hammer-of-thunderbolts",
         "op": "add",
         "value": 1
       },
       {
+        "key": "damage.srd:item:hammer-of-thunderbolts.add",
         "target": "damage.srd:item:hammer-of-thunderbolts",
         "op": "add",
         "value": 1
       },
       {
+        "key": "abilities.str.score.add",
         "target": "abilities.str.score",
         "op": "add",
         "value": 4
@@ -2491,6 +2561,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "abilities.int.score.base",
         "target": "abilities.int.score",
         "op": "base",
         "value": 19
@@ -2513,6 +2584,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -2748,6 +2820,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "abilities.dex.score.add",
         "target": "abilities.dex.score",
         "op": "add",
         "value": 2
@@ -2785,6 +2858,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "abilities.con.score.add",
         "target": "abilities.con.score",
         "op": "add",
         "value": 2
@@ -2853,6 +2927,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "abilities.wis.score.add",
         "target": "abilities.wis.score",
         "op": "add",
         "value": 2
@@ -2875,6 +2950,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "abilities.int.score.add",
         "target": "abilities.int.score",
         "op": "add",
         "value": 2
@@ -2897,6 +2973,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "abilities.cha.score.add",
         "target": "abilities.cha.score",
         "op": "add",
         "value": 2
@@ -2919,6 +2996,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "proficiencyBonus.add",
         "target": "proficiencyBonus",
         "op": "add",
         "value": 1
@@ -2941,6 +3019,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1
@@ -2993,6 +3072,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "abilities.str.score.add",
         "target": "abilities.str.score",
         "op": "add",
         "value": 2
@@ -3131,11 +3211,13 @@
     },
     "modifiers": [
       {
+        "key": "attacks.srd:item:mace-of-smiting.add",
         "target": "attacks.srd:item:mace-of-smiting",
         "op": "add",
         "value": 1
       },
       {
+        "key": "damage.srd:item:mace-of-smiting.add",
         "target": "damage.srd:item:mace-of-smiting",
         "op": "add",
         "value": 1
@@ -3206,6 +3288,7 @@
     "rarity": "very rare",
     "modifiers": [
       {
+        "key": "abilities.con.score.add",
         "target": "abilities.con.score",
         "op": "add",
         "value": 2
@@ -3258,6 +3341,7 @@
     "rarity": "very rare",
     "modifiers": [
       {
+        "key": "abilities.str.score.add",
         "target": "abilities.str.score",
         "op": "add",
         "value": 2
@@ -3295,6 +3379,7 @@
     "rarity": "very rare",
     "modifiers": [
       {
+        "key": "abilities.dex.score.add",
         "target": "abilities.dex.score",
         "op": "add",
         "value": 2
@@ -3450,6 +3535,7 @@
     "text": "When you nock an arrow on this bow, it whispers in Elvish, \"Swift defeat to my enemies.\" When you use this weapon to make a ranged attack, you can, as a command phrase, say, \"Swift death to you who have wronged me.\" The target of your attack becomes your sworn enemy until it dies or until dawn seven days later. You can have only one such sworn enemy at a time. When your sworn enemy dies, you can choose a new one after the next dawn.\n\nWhen you make a ranged attack roll with this weapon against your sworn enemy, you have advantage on the roll. In addition, your target gains no benefit from cover, other than total cover, and you suffer no disadvantage due to long range. If the attack hits, your sworn enemy takes an extra 3d6 piercing damage.\n\nWhile your sworn enemy lives, you have disadvantage on attack rolls with all other weapons.",
     "modifiers": [
       {
+        "key": "attacks.all.disadvantage",
         "target": "attacks.all",
         "op": "disadvantage",
         "when": {
@@ -3499,11 +3585,13 @@
     "rarity": "very rare",
     "modifiers": [
       {
+        "key": "attacks.srd:item:oil-of-sharpness.add",
         "target": "attacks.srd:item:oil-of-sharpness",
         "op": "add",
         "value": 3
       },
       {
+        "key": "damage.srd:item:oil-of-sharpness.add",
         "target": "damage.srd:item:oil-of-sharpness",
         "op": "add",
         "value": 3
@@ -3597,6 +3685,7 @@
     "text": "You are immune to contracting any disease while you wear this pendant. If you are already infected with a disease, the effects of the disease are suppressed while you wear the pendant.",
     "modifiers": [
       {
+        "key": "immunities.include",
         "target": "immunities",
         "op": "include",
         "value": [
@@ -3627,6 +3716,7 @@
     "rarity": "rare",
     "modifiers": [
       {
+        "key": "immunities.include",
         "target": "immunities",
         "op": "include",
         "value": [
@@ -3634,6 +3724,7 @@
         ]
       },
       {
+        "key": "conditionImmunities.include",
         "target": "conditionImmunities",
         "op": "include",
         "value": [
@@ -3806,6 +3897,7 @@
     "rarity": "uncommon",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -3881,6 +3973,7 @@
     "rarity": "common",
     "modifiers": [
       {
+        "key": "speed.climb.base",
         "target": "speed.climb",
         "op": "base",
         "value": "@speed.walk"
@@ -3910,6 +4003,7 @@
     "rarity": "very rare",
     "modifiers": [
       {
+        "key": "abilities.str.score.base",
         "target": "abilities.str.score",
         "op": "base",
         "value": 27
@@ -3939,6 +4033,7 @@
     "rarity": "uncommon",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -3992,6 +4087,7 @@
     "rarity": "rare",
     "modifiers": [
       {
+        "key": "abilities.str.score.base",
         "target": "abilities.str.score",
         "op": "base",
         "value": 25
@@ -4021,6 +4117,7 @@
     "rarity": "uncommon",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -4052,6 +4149,7 @@
     "rarity": "very rare",
     "modifiers": [
       {
+        "key": "speed.fly.base",
         "target": "speed.fly",
         "op": "base",
         "value": "@speed.walk"
@@ -4081,6 +4179,7 @@
     "rarity": "uncommon",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -4112,6 +4211,7 @@
     "rarity": "rare",
     "modifiers": [
       {
+        "key": "abilities.str.score.base",
         "target": "abilities.str.score",
         "op": "base",
         "value": 23
@@ -4290,6 +4390,7 @@
     "rarity": "uncommon",
     "modifiers": [
       {
+        "key": "abilities.str.score.base",
         "target": "abilities.str.score",
         "op": "base",
         "value": 21
@@ -4341,6 +4442,7 @@
     "rarity": "uncommon",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -4394,6 +4496,7 @@
     "rarity": "uncommon",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -4447,6 +4550,7 @@
     "rarity": "uncommon",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -4478,6 +4582,7 @@
     "rarity": "uncommon",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -4509,6 +4614,7 @@
     "rarity": "uncommon",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -4562,6 +4668,7 @@
     "rarity": "rare",
     "modifiers": [
       {
+        "key": "abilities.str.score.base",
         "target": "abilities.str.score",
         "op": "base",
         "value": 23
@@ -4591,6 +4698,7 @@
     "rarity": "legendary",
     "modifiers": [
       {
+        "key": "abilities.str.score.base",
         "target": "abilities.str.score",
         "op": "base",
         "value": 29
@@ -4678,6 +4786,7 @@
     "rarity": "uncommon",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -4739,11 +4848,13 @@
     },
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1
       },
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -4782,6 +4893,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -4806,6 +4918,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -4813,11 +4926,13 @@
         ]
       },
       {
+        "key": "speed.fly.base",
         "target": "speed.fly",
         "op": "base",
         "value": "@speed.walk"
       },
       {
+        "key": "attacks.all.advantage",
         "target": "attacks.all",
         "op": "advantage",
         "when": {
@@ -4880,6 +4995,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -4919,6 +5035,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -4926,6 +5043,7 @@
         ]
       },
       {
+        "key": "attacks.all.advantage",
         "target": "attacks.all",
         "op": "advantage",
         "when": {
@@ -5019,6 +5137,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -5026,6 +5145,7 @@
         ]
       },
       {
+        "key": "immunities.include",
         "target": "immunities",
         "op": "include",
         "value": [
@@ -5033,6 +5153,7 @@
         ]
       },
       {
+        "key": "attacks.all.advantage",
         "target": "attacks.all",
         "op": "advantage",
         "when": {
@@ -5044,6 +5165,7 @@
         }
       },
       {
+        "key": "languages.include",
         "target": "languages",
         "op": "include",
         "value": [
@@ -5136,6 +5258,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -5160,6 +5283,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -5229,6 +5353,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -5268,6 +5393,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -5292,6 +5418,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -5316,11 +5443,13 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1
       },
       {
+        "key": "saves.all.add",
         "target": "saves.all",
         "op": "add",
         "value": 1
@@ -5343,6 +5472,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -5367,6 +5497,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -5460,6 +5591,7 @@
     "rarity": "uncommon",
     "modifiers": [
       {
+        "key": "speed.swim.base",
         "target": "speed.swim",
         "op": "base",
         "value": 40
@@ -5536,6 +5668,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -5560,6 +5693,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -5595,6 +5729,7 @@
     "text": "While wearing this ring, you have advantage on attack rolls against elementals from the Elemental Plane of Water and they have disadvantage on attack rolls against you. In addition, you have access to properties based on the Elemental Plane of Water.\n\nThe ring has 5 charges. It regains 1d4 + 1 expended charges daily at dawn. Spells cast from the ring have a save DC of 17.\n\nYou can expend 2 of the ring's charges to cast dominate monster on a water elemental. In addition, you can stand on and walk across liquid surfaces as if they were solid ground. You can also speak and understand Aquan.\n\nIf you help slay a water elemental while attuned to the ring, you gain access to the following additional properties:\n\n- You can breathe underwater and have a swimming speed equal to your walking speed.\n- You can cast the following spells from the ring, expending the necessary number of charges: create or destroy water (1 charge), control water (3 charges), ice storm (2 charges), or wall of ice (3 charges).",
     "modifiers": [
       {
+        "key": "attacks.all.advantage",
         "target": "attacks.all",
         "op": "advantage",
         "when": {
@@ -5711,6 +5846,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "saves.all.add",
         "target": "saves.all",
         "op": "add",
         "value": 1
@@ -5758,11 +5894,13 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "spellcasting.all.attack.add",
         "target": "spellcasting.all.attack",
         "op": "add",
         "value": 2
       },
       {
+        "key": "spellcasting.all.dc.add",
         "target": "spellcasting.all.dc",
         "op": "add",
         "value": 2
@@ -5816,11 +5954,13 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1
       },
       {
+        "key": "saves.all.add",
         "target": "saves.all",
         "op": "add",
         "value": 1
@@ -5844,11 +5984,13 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "attacks.srd:item:rod-of-lordly-might.add",
         "target": "attacks.srd:item:rod-of-lordly-might",
         "op": "add",
         "value": 3
       },
       {
+        "key": "damage.srd:item:rod-of-lordly-might.add",
         "target": "damage.srd:item:rod-of-lordly-might",
         "op": "add",
         "value": 3
@@ -5957,6 +6099,7 @@
     ],
     "modifiers": [
       {
+        "key": "saves.all.advantage",
         "target": "saves.all",
         "op": "advantage",
         "when": {
@@ -5999,11 +6142,13 @@
     },
     "modifiers": [
       {
+        "key": "attacks.srd:item:scimitar-of-speed.add",
         "target": "attacks.srd:item:scimitar-of-speed",
         "op": "add",
         "value": 2
       },
       {
+        "key": "damage.srd:item:scimitar-of-speed.add",
         "target": "damage.srd:item:scimitar-of-speed",
         "op": "add",
         "value": 2
@@ -6028,6 +6173,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 2,
@@ -6059,11 +6205,13 @@
     },
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1
       },
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -6088,6 +6236,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "speed.climb.base",
         "target": "speed.climb",
         "op": "base",
         "value": "@speed.walk"
@@ -6276,6 +6425,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 2,
@@ -6344,6 +6494,7 @@
     },
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -6386,6 +6537,7 @@
     },
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -6461,26 +6613,31 @@
     },
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 2
       },
       {
+        "key": "attacks.srd:item:staff-of-power.add",
         "target": "attacks.srd:item:staff-of-power",
         "op": "add",
         "value": 2
       },
       {
+        "key": "damage.srd:item:staff-of-power.add",
         "target": "damage.srd:item:staff-of-power",
         "op": "add",
         "value": 2
       },
       {
+        "key": "saves.all.add",
         "target": "saves.all",
         "op": "add",
         "value": 2
       },
       {
+        "key": "spellcasting.all.attack.add",
         "target": "spellcasting.all.attack",
         "op": "add",
         "value": 2
@@ -6521,11 +6678,13 @@
     },
     "modifiers": [
       {
+        "key": "attacks.srd:item:staff-of-striking.add",
         "target": "attacks.srd:item:staff-of-striking",
         "op": "add",
         "value": 3
       },
       {
+        "key": "damage.srd:item:staff-of-striking.add",
         "target": "damage.srd:item:staff-of-striking",
         "op": "add",
         "value": 3
@@ -6599,21 +6758,25 @@
     },
     "modifiers": [
       {
+        "key": "attacks.srd:item:staff-of-the-magi.add",
         "target": "attacks.srd:item:staff-of-the-magi",
         "op": "add",
         "value": 2
       },
       {
+        "key": "damage.srd:item:staff-of-the-magi.add",
         "target": "damage.srd:item:staff-of-the-magi",
         "op": "add",
         "value": 2
       },
       {
+        "key": "spellcasting.all.attack.add",
         "target": "spellcasting.all.attack",
         "op": "add",
         "value": 2
       },
       {
+        "key": "saves.all.advantage",
         "target": "saves.all",
         "op": "advantage",
         "when": {
@@ -6684,16 +6847,19 @@
     },
     "modifiers": [
       {
+        "key": "attacks.srd:item:staff-of-the-woodlands.add",
         "target": "attacks.srd:item:staff-of-the-woodlands",
         "op": "add",
         "value": 2
       },
       {
+        "key": "damage.srd:item:staff-of-the-woodlands.add",
         "target": "damage.srd:item:staff-of-the-woodlands",
         "op": "add",
         "value": 2
       },
       {
+        "key": "spellcasting.all.attack.add",
         "target": "spellcasting.all.attack",
         "op": "add",
         "value": 2
@@ -6734,11 +6900,13 @@
     },
     "modifiers": [
       {
+        "key": "attacks.srd:item:staff-of-thunder-and-lightning.add",
         "target": "attacks.srd:item:staff-of-thunder-and-lightning",
         "op": "add",
         "value": 2
       },
       {
+        "key": "damage.srd:item:staff-of-thunder-and-lightning.add",
         "target": "damage.srd:item:staff-of-thunder-and-lightning",
         "op": "add",
         "value": 2
@@ -6809,11 +6977,13 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "saves.all.add",
         "target": "saves.all",
         "op": "add",
         "value": 1
       },
       {
+        "key": "checks.all.add",
         "target": "checks.all",
         "op": "add",
         "value": 1
@@ -6849,11 +7019,13 @@
     },
     "modifiers": [
       {
+        "key": "attacks.srd:item:sun-blade.add",
         "target": "attacks.srd:item:sun-blade",
         "op": "add",
         "value": 2
       },
       {
+        "key": "damage.srd:item:sun-blade.add",
         "target": "damage.srd:item:sun-blade",
         "op": "add",
         "value": 2
@@ -6877,6 +7049,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "spellcasting.all.attack.add",
         "target": "spellcasting.all.attack",
         "op": "add",
         "value": 2
@@ -6925,6 +7098,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "spellcasting.all.attack.add",
         "target": "spellcasting.all.attack",
         "op": "add",
         "value": 2
@@ -6956,6 +7130,7 @@
     "rarity": "very rare",
     "modifiers": [
       {
+        "key": "abilities.int.score.add",
         "target": "abilities.int.score",
         "op": "add",
         "value": 2
@@ -6978,6 +7153,7 @@
     "rarity": "very rare",
     "modifiers": [
       {
+        "key": "abilities.cha.score.add",
         "target": "abilities.cha.score",
         "op": "add",
         "value": 2
@@ -7000,6 +7176,7 @@
     "rarity": "very rare",
     "modifiers": [
       {
+        "key": "abilities.wis.score.add",
         "target": "abilities.wis.score",
         "op": "add",
         "value": 2
@@ -7118,6 +7295,7 @@
         "name": "Assisted Escape (save)",
         "modifiers": [
           {
+            "key": "saves.all.advantage",
             "target": "saves.all",
             "op": "advantage",
             "when": {
@@ -7135,6 +7313,7 @@
         "name": "Assisted Escape (grapple)",
         "modifiers": [
           {
+            "key": "checks.all.advantage",
             "target": "checks.all",
             "op": "advantage",
             "when": {
@@ -7486,11 +7665,13 @@
     },
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1
       },
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -7529,6 +7710,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "speed.fly.base",
         "target": "speed.fly",
         "op": "base",
         "value": "@speed.walk"
@@ -7551,6 +7733,7 @@
     "attunement": true,
     "modifiers": [
       {
+        "key": "speed.fly.base",
         "target": "speed.fly",
         "op": "base",
         "value": 60

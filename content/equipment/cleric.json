@@ -6,9 +6,11 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:light-crossbow",
         "item": "srd:item:light-crossbow"
       },
       {
+        "key": "srd:item:crossbow-bolts-20",
         "item": "srd:item:crossbow-bolts-20"
       }
     ]
@@ -42,6 +44,7 @@
     "text": "(a) a mace or (b) a warhammer (if proficient)\n(a) scale mail, (b) leather armor, or (c) chain mail (if proficient)\n(a) a light crossbow and 20 bolts or (b) any simple weapon\n(a) a priest's pack or (b) an explorer's pack\nA shield and a holy symbol",
     "equipment": [
       {
+        "key": "srd:item:shield",
         "item": "srd:item:shield"
       }
     ],
@@ -120,6 +123,7 @@
     "text": "5d4 × 10 gp",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "dice": "5d4",
           "multiplier": 10

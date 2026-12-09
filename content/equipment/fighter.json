@@ -6,6 +6,7 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:chain-mail",
         "item": "srd:item:chain-mail"
       }
     ]
@@ -17,12 +18,15 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:leather-armor",
         "item": "srd:item:leather-armor"
       },
       {
+        "key": "srd:item:longbow",
         "item": "srd:item:longbow"
       },
       {
+        "key": "srd:item:arrows-20",
         "item": "srd:item:arrows-20"
       }
     ]
@@ -34,6 +38,7 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:shield",
         "item": "srd:item:shield"
       }
     ],
@@ -82,9 +87,11 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:light-crossbow",
         "item": "srd:item:light-crossbow"
       },
       {
+        "key": "srd:item:crossbow-bolts-20",
         "item": "srd:item:crossbow-bolts-20"
       }
     ]
@@ -96,6 +103,7 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:handaxe",
         "item": "srd:item:handaxe",
         "quantity": 2
       }
@@ -167,6 +175,7 @@
     "text": "5d4 × 10 gp",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "dice": "5d4",
           "multiplier": 10

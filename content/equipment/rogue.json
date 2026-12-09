@@ -6,9 +6,11 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:shortbow",
         "item": "srd:item:shortbow"
       },
       {
+        "key": "srd:item:arrows-20",
         "item": "srd:item:arrows-20"
       }
     ]
@@ -20,6 +22,7 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:shortsword",
         "item": "srd:item:shortsword"
       }
     ]
@@ -32,13 +35,16 @@
     "text": "(a) a rapier or (b) a shortsword\n(a) a shortbow and quiver of 20 arrows or (b) a shortsword\n(a) a burglar's pack, (b) a dungeoneer's pack, or (c) an explorer's pack\nLeather armor, two daggers, and thieves' tools",
     "equipment": [
       {
+        "key": "srd:item:leather-armor",
         "item": "srd:item:leather-armor"
       },
       {
+        "key": "srd:item:dagger",
         "item": "srd:item:dagger",
         "quantity": 2
       },
       {
+        "key": "srd:item:thieves-tools",
         "item": "srd:item:thieves-tools"
       }
     ],
@@ -92,6 +98,7 @@
     "text": "4d4 × 10 gp",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "dice": "4d4",
           "multiplier": 10

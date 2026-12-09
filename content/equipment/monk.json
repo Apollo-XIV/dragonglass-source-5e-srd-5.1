@@ -6,6 +6,7 @@
     "source": "srd",
     "equipment": [
       {
+        "key": "srd:item:shortsword",
         "item": "srd:item:shortsword"
       }
     ]
@@ -39,6 +40,7 @@
     "text": "(a) a shortsword or (b) any simple weapon\n(a) a dungeoneer's pack or (b) an explorer's pack\n10 darts",
     "equipment": [
       {
+        "key": "srd:item:dart",
         "item": "srd:item:dart",
         "quantity": 10
       }
@@ -79,6 +81,7 @@
     "text": "5d4 gp",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "dice": "5d4",
           "multiplier": 1
