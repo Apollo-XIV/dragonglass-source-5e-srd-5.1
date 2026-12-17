@@ -24,48 +24,56 @@
     "primaryAbility": [
       "cha"
     ],
-    "x-multiclass-proficiencies": {
-      "skills": [
+    "multiclass": {
+      "choices": [
         {
-          "choose": {
-            "from": [
-              "athletics",
-              "acrobatics",
-              "sleight of hand",
-              "stealth",
-              "arcana",
-              "history",
-              "investigation",
-              "nature",
-              "religion",
-              "animal handling",
-              "insight",
-              "medicine",
-              "perception",
-              "survival",
-              "deception",
-              "intimidation",
-              "performance",
-              "persuasion"
-            ],
-            "count": 1
+          "id": "srd:class:bard:multiclass:skill",
+          "name": "Skill Proficiency",
+          "count": 1,
+          "from": {
+            "ids": [
+              "srd:skill:athletics",
+              "srd:skill:acrobatics",
+              "srd:skill:sleight-of-hand",
+              "srd:skill:stealth",
+              "srd:skill:arcana",
+              "srd:skill:history",
+              "srd:skill:investigation",
+              "srd:skill:nature",
+              "srd:skill:religion",
+              "srd:skill:animal-handling",
+              "srd:skill:insight",
+              "srd:skill:medicine",
+              "srd:skill:perception",
+              "srd:skill:survival",
+              "srd:skill:deception",
+              "srd:skill:intimidation",
+              "srd:skill:performance",
+              "srd:skill:persuasion"
+            ]
           }
+        },
+        {
+          "id": "srd:class:bard:multiclass:tool",
+          "name": "Tool Proficiency",
+          "count": 1,
+          "from": {
+            "kind": "tool",
+            "tags": [
+              "musical-instrument"
+            ]
+          },
+          "text": "one musical instrument of your choice"
         }
       ],
-      "tools": [
-        "one {@item musical instrument|PHB} of your choice"
-      ],
-      "toolProficiencies": [
+      "modifiers": [
         {
-          "anyMusicalInstrument": 1
-        }
-      ],
-      "armor": [
-        "light"
-      ],
-      "armorProficiencies": [
-        {
-          "light": true
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light"
+          ]
         }
       ]
     },
@@ -127,75 +135,77 @@
         22
       ]
     },
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd:bard:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd:bard:kit",
+              "srd:bard:gold"
+            ]
+          }
+        },
+        {
+          "id": "srd:class:bard:skill",
+          "name": "Skill Proficiency",
+          "count": 3,
+          "from": {
+            "kind": "skill"
+          }
+        },
+        {
+          "id": "srd:class:bard:tool",
+          "name": "Tool Proficiency",
+          "count": 3,
+          "from": {
+            "kind": "tool",
+            "tags": [
+              "musical-instrument"
+            ]
+          },
+          "text": "three musical instruments of your choice"
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.dex.proficiency",
+          "target": "saves.dex",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.cha.proficiency",
+          "target": "saves.cha",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple",
+            "srd:item:hand-crossbow",
+            "srd:item:longsword",
+            "srd:item:rapier",
+            "srd:item:shortsword"
+          ]
+        }
+      ]
+    },
     "levels": {
       "1": {
-        "choices": [
-          {
-            "id": "srd:bard:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd:bard:kit",
-                "srd:bard:gold"
-              ]
-            }
-          },
-          {
-            "id": "srd:class:bard:skill",
-            "name": "Skill Proficiency",
-            "count": 3,
-            "from": {
-              "kind": "skill"
-            }
-          },
-          {
-            "id": "srd:class:bard:tool",
-            "name": "Tool Proficiency",
-            "count": 3,
-            "from": {
-              "kind": "tool",
-              "tags": [
-                "musical-instrument"
-              ]
-            },
-            "text": "three musical instruments of your choice"
-          }
-        ],
-        "modifiers": [
-          {
-            "key": "saves.dex.proficiency",
-            "target": "saves.dex",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.cha.proficiency",
-            "target": "saves.cha",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.armor.include",
-            "target": "proficiencies.armor",
-            "op": "include",
-            "value": [
-              "light"
-            ]
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple",
-              "srd:item:hand-crossbow",
-              "srd:item:longsword",
-              "srd:item:rapier",
-              "srd:item:shortsword"
-            ]
-          }
-        ],
         "grants": [
           "srd:bard:bardic-inspiration",
           "srd:bard:spellcasting"

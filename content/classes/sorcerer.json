@@ -104,35 +104,69 @@
         15
       ]
     },
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd:sorcerer:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd:sorcerer:kit",
+              "srd:sorcerer:gold"
+            ]
+          }
+        },
+        {
+          "id": "srd:class:sorcerer:skill",
+          "name": "Skill Proficiency",
+          "count": 2,
+          "from": {
+            "ids": [
+              "srd:skill:arcana",
+              "srd:skill:deception",
+              "srd:skill:insight",
+              "srd:skill:intimidation",
+              "srd:skill:persuasion",
+              "srd:skill:religion"
+            ]
+          }
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.con.proficiency",
+          "target": "saves.con",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.cha.proficiency",
+          "target": "saves.cha",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "srd:item:dagger",
+            "srd:item:dart",
+            "srd:item:sling",
+            "srd:item:quarterstaff",
+            "srd:item:light-crossbow"
+          ]
+        }
+      ]
+    },
     "levels": {
       "1": {
+        "grants": [
+          "srd:sorcerer:spellcasting",
+          "srd:sorcerer:sorcerous-origin"
+        ],
         "choices": [
-          {
-            "id": "srd:sorcerer:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd:sorcerer:kit",
-                "srd:sorcerer:gold"
-              ]
-            }
-          },
-          {
-            "id": "srd:class:sorcerer:skill",
-            "name": "Skill Proficiency",
-            "count": 2,
-            "from": {
-              "ids": [
-                "srd:skill:arcana",
-                "srd:skill:deception",
-                "srd:skill:insight",
-                "srd:skill:intimidation",
-                "srd:skill:persuasion",
-                "srd:skill:religion"
-              ]
-            }
-          },
           {
             "id": "srd:class:sorcerer:subclass",
             "name": "Sorcerous Origin",
@@ -144,36 +178,6 @@
               ]
             }
           }
-        ],
-        "modifiers": [
-          {
-            "key": "saves.con.proficiency",
-            "target": "saves.con",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.cha.proficiency",
-            "target": "saves.cha",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "srd:item:dagger",
-              "srd:item:dart",
-              "srd:item:sling",
-              "srd:item:quarterstaff",
-              "srd:item:light-crossbow"
-            ]
-          }
-        ],
-        "grants": [
-          "srd:sorcerer:spellcasting",
-          "srd:sorcerer:sorcerous-origin"
         ]
       },
       "2": {

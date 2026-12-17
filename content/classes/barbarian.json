@@ -24,17 +24,24 @@
     "primaryAbility": [
       "str"
     ],
-    "x-multiclass-proficiencies": {
-      "weapons": [
-        "simple",
-        "martial"
-      ],
-      "armor": [
-        "shield"
-      ],
-      "armorProficiencies": [
+    "multiclass": {
+      "modifiers": [
         {
-          "shield": true
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "shield"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple",
+            "martial"
+          ]
         }
       ]
     },
@@ -84,69 +91,71 @@
         4
       ]
     },
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd:barbarian:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd:barbarian:kit",
+              "srd:barbarian:gold"
+            ]
+          }
+        },
+        {
+          "id": "srd:class:barbarian:skill",
+          "name": "Skill Proficiency",
+          "count": 2,
+          "from": {
+            "ids": [
+              "srd:skill:animal-handling",
+              "srd:skill:athletics",
+              "srd:skill:intimidation",
+              "srd:skill:nature",
+              "srd:skill:perception",
+              "srd:skill:survival"
+            ]
+          }
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.str.proficiency",
+          "target": "saves.str",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.con.proficiency",
+          "target": "saves.con",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light",
+            "medium",
+            "shield"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple",
+            "martial"
+          ]
+        }
+      ]
+    },
     "levels": {
       "1": {
-        "choices": [
-          {
-            "id": "srd:barbarian:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd:barbarian:kit",
-                "srd:barbarian:gold"
-              ]
-            }
-          },
-          {
-            "id": "srd:class:barbarian:skill",
-            "name": "Skill Proficiency",
-            "count": 2,
-            "from": {
-              "ids": [
-                "srd:skill:animal-handling",
-                "srd:skill:athletics",
-                "srd:skill:intimidation",
-                "srd:skill:nature",
-                "srd:skill:perception",
-                "srd:skill:survival"
-              ]
-            }
-          }
-        ],
-        "modifiers": [
-          {
-            "key": "saves.str.proficiency",
-            "target": "saves.str",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.con.proficiency",
-            "target": "saves.con",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.armor.include",
-            "target": "proficiencies.armor",
-            "op": "include",
-            "value": [
-              "light",
-              "medium",
-              "shield"
-            ]
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple",
-              "martial"
-            ]
-          }
-        ],
         "grants": [
           "srd:barbarian:rage",
           "srd:barbarian:unarmored-defense"

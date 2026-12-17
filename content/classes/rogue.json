@@ -24,41 +24,40 @@
     "primaryAbility": [
       "dex"
     ],
-    "x-multiclass-proficiencies": {
-      "skills": [
+    "multiclass": {
+      "grants": [
+        "srd:tool:thieves-tools"
+      ],
+      "choices": [
         {
-          "choose": {
-            "from": [
-              "acrobatics",
-              "athletics",
-              "deception",
-              "insight",
-              "intimidation",
-              "investigation",
-              "perception",
-              "performance",
-              "persuasion",
-              "sleight of hand",
-              "stealth"
-            ],
-            "count": 1
+          "id": "srd:class:rogue:multiclass:skill",
+          "name": "Skill Proficiency",
+          "count": 1,
+          "from": {
+            "ids": [
+              "srd:skill:acrobatics",
+              "srd:skill:athletics",
+              "srd:skill:deception",
+              "srd:skill:insight",
+              "srd:skill:intimidation",
+              "srd:skill:investigation",
+              "srd:skill:perception",
+              "srd:skill:performance",
+              "srd:skill:persuasion",
+              "srd:skill:sleight-of-hand",
+              "srd:skill:stealth"
+            ]
           }
         }
       ],
-      "tools": [
-        "{@item thieves' tools|PHB}"
-      ],
-      "toolProficiencies": [
+      "modifiers": [
         {
-          "thieves' tools": true
-        }
-      ],
-      "armor": [
-        "light"
-      ],
-      "armorProficiencies": [
-        {
-          "light": true
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light"
+          ]
         }
       ]
     },
@@ -86,40 +85,86 @@
         "10d6"
       ]
     },
+    "firstClass": {
+      "grants": [
+        "srd:tool:thieves-tools"
+      ],
+      "choices": [
+        {
+          "id": "srd:rogue:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd:rogue:kit",
+              "srd:rogue:gold"
+            ]
+          }
+        },
+        {
+          "id": "srd:class:rogue:skill",
+          "name": "Skill Proficiency",
+          "count": 4,
+          "from": {
+            "ids": [
+              "srd:skill:acrobatics",
+              "srd:skill:athletics",
+              "srd:skill:deception",
+              "srd:skill:insight",
+              "srd:skill:intimidation",
+              "srd:skill:investigation",
+              "srd:skill:perception",
+              "srd:skill:performance",
+              "srd:skill:persuasion",
+              "srd:skill:sleight-of-hand",
+              "srd:skill:stealth"
+            ]
+          }
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.dex.proficiency",
+          "target": "saves.dex",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.int.proficiency",
+          "target": "saves.int",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple",
+            "srd:item:hand-crossbow",
+            "srd:item:longsword",
+            "srd:item:rapier",
+            "srd:item:shortsword"
+          ]
+        }
+      ]
+    },
     "levels": {
       "1": {
+        "grants": [
+          "srd:rogue:expertise",
+          "srd:rogue:sneak-attack",
+          "srd:rogue:thieves-cant"
+        ],
         "choices": [
-          {
-            "id": "srd:rogue:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd:rogue:kit",
-                "srd:rogue:gold"
-              ]
-            }
-          },
-          {
-            "id": "srd:class:rogue:skill",
-            "name": "Skill Proficiency",
-            "count": 4,
-            "from": {
-              "ids": [
-                "srd:skill:acrobatics",
-                "srd:skill:athletics",
-                "srd:skill:deception",
-                "srd:skill:insight",
-                "srd:skill:intimidation",
-                "srd:skill:investigation",
-                "srd:skill:perception",
-                "srd:skill:performance",
-                "srd:skill:persuasion",
-                "srd:skill:sleight-of-hand",
-                "srd:skill:stealth"
-              ]
-            }
-          },
           {
             "id": "srd:class:rogue:expertise-1",
             "name": "Expertise",
@@ -140,46 +185,6 @@
                 }
               ]
             }
-          }
-        ],
-        "grants": [
-          "srd:tool:thieves-tools",
-          "srd:rogue:expertise",
-          "srd:rogue:sneak-attack",
-          "srd:rogue:thieves-cant"
-        ],
-        "modifiers": [
-          {
-            "key": "saves.dex.proficiency",
-            "target": "saves.dex",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.int.proficiency",
-            "target": "saves.int",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.armor.include",
-            "target": "proficiencies.armor",
-            "op": "include",
-            "value": [
-              "light"
-            ]
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple",
-              "srd:item:hand-crossbow",
-              "srd:item:longsword",
-              "srd:item:rapier",
-              "srd:item:shortsword"
-            ]
           }
         ]
       },

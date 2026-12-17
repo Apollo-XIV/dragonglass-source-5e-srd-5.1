@@ -30,10 +30,17 @@
       "dex",
       "wis"
     ],
-    "x-multiclass-proficiencies": {
-      "weapons": [
-        "simple",
-        "{@item shortsword|phb|shortswords}"
+    "multiclass": {
+      "modifiers": [
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple",
+            "srd:item:shortsword"
+          ]
+        }
       ]
     },
     "tables": {
@@ -104,72 +111,74 @@
         30
       ]
     },
-    "levels": {
-      "1": {
-        "choices": [
-          {
-            "id": "srd:monk:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd:monk:kit",
-                "srd:monk:gold"
-              ]
-            }
-          },
-          {
-            "id": "srd:class:monk:skill",
-            "name": "Skill Proficiency",
-            "count": 2,
-            "from": {
-              "ids": [
-                "srd:skill:acrobatics",
-                "srd:skill:athletics",
-                "srd:skill:history",
-                "srd:skill:insight",
-                "srd:skill:religion",
-                "srd:skill:stealth"
-              ]
-            }
-          },
-          {
-            "id": "srd:class:monk:tool",
-            "name": "Tool Proficiency",
-            "count": 1,
-            "from": {
-              "kind": "tool",
-              "tags": [
-                "artisans-tools",
-                "musical-instrument"
-              ]
-            },
-            "text": "any one type of artisan's tools or any one musical instrument of your choice"
-          }
-        ],
-        "modifiers": [
-          {
-            "key": "saves.str.proficiency",
-            "target": "saves.str",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.dex.proficiency",
-            "target": "saves.dex",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple",
-              "srd:item:shortsword"
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd:monk:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd:monk:kit",
+              "srd:monk:gold"
             ]
           }
-        ],
+        },
+        {
+          "id": "srd:class:monk:skill",
+          "name": "Skill Proficiency",
+          "count": 2,
+          "from": {
+            "ids": [
+              "srd:skill:acrobatics",
+              "srd:skill:athletics",
+              "srd:skill:history",
+              "srd:skill:insight",
+              "srd:skill:religion",
+              "srd:skill:stealth"
+            ]
+          }
+        },
+        {
+          "id": "srd:class:monk:tool",
+          "name": "Tool Proficiency",
+          "count": 1,
+          "from": {
+            "kind": "tool",
+            "tags": [
+              "artisans-tools",
+              "musical-instrument"
+            ]
+          },
+          "text": "any one type of artisan's tools or any one musical instrument of your choice"
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.str.proficiency",
+          "target": "saves.str",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.dex.proficiency",
+          "target": "saves.dex",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple",
+            "srd:item:shortsword"
+          ]
+        }
+      ]
+    },
+    "levels": {
+      "1": {
         "grants": [
           "srd:monk:unarmored-defense",
           "srd:monk:martial-arts"

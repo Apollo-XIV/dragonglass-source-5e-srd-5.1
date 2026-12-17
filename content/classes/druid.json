@@ -24,20 +24,17 @@
     "primaryAbility": [
       "wis"
     ],
-    "x-multiclass-proficiencies": {
-      "armor": [
-        "light",
-        "medium",
+    "multiclass": {
+      "modifiers": [
         {
-          "proficiency": "shield",
-          "full": "shields (druids will not wear armor or use shields made of metal)"
-        }
-      ],
-      "armorProficiencies": [
-        {
-          "light": true,
-          "medium": true,
-          "shield": true
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light",
+            "medium",
+            "shield"
+          ]
         }
       ]
     },
@@ -98,83 +95,87 @@
         "unlimited"
       ]
     },
+    "firstClass": {
+      "grants": [
+        "srd:tool:herbalism-kit"
+      ],
+      "choices": [
+        {
+          "id": "srd:druid:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd:druid:kit",
+              "srd:druid:gold"
+            ]
+          }
+        },
+        {
+          "id": "srd:class:druid:skill",
+          "name": "Skill Proficiency",
+          "count": 2,
+          "from": {
+            "ids": [
+              "srd:skill:arcana",
+              "srd:skill:animal-handling",
+              "srd:skill:insight",
+              "srd:skill:medicine",
+              "srd:skill:nature",
+              "srd:skill:perception",
+              "srd:skill:religion",
+              "srd:skill:survival"
+            ]
+          }
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.int.proficiency",
+          "target": "saves.int",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.wis.proficiency",
+          "target": "saves.wis",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light",
+            "medium",
+            "shield"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "srd:item:club",
+            "srd:item:dagger",
+            "srd:item:dart",
+            "srd:item:javelin",
+            "srd:item:mace",
+            "srd:item:quarterstaff",
+            "srd:item:scimitar",
+            "srd:item:sickle",
+            "srd:item:sling",
+            "srd:item:spear"
+          ]
+        }
+      ]
+    },
     "levels": {
       "1": {
-        "choices": [
-          {
-            "id": "srd:druid:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd:druid:kit",
-                "srd:druid:gold"
-              ]
-            }
-          },
-          {
-            "id": "srd:class:druid:skill",
-            "name": "Skill Proficiency",
-            "count": 2,
-            "from": {
-              "ids": [
-                "srd:skill:arcana",
-                "srd:skill:animal-handling",
-                "srd:skill:insight",
-                "srd:skill:medicine",
-                "srd:skill:nature",
-                "srd:skill:perception",
-                "srd:skill:religion",
-                "srd:skill:survival"
-              ]
-            }
-          }
-        ],
         "grants": [
-          "srd:tool:herbalism-kit",
           "srd:druid:druidic",
           "srd:druid:spellcasting"
-        ],
-        "modifiers": [
-          {
-            "key": "saves.int.proficiency",
-            "target": "saves.int",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.wis.proficiency",
-            "target": "saves.wis",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.armor.include",
-            "target": "proficiencies.armor",
-            "op": "include",
-            "value": [
-              "light",
-              "medium",
-              "shield"
-            ]
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "srd:item:club",
-              "srd:item:dagger",
-              "srd:item:dart",
-              "srd:item:javelin",
-              "srd:item:mace",
-              "srd:item:quarterstaff",
-              "srd:item:scimitar",
-              "srd:item:sickle",
-              "srd:item:sling",
-              "srd:item:spear"
-            ]
-          }
         ]
       },
       "2": {

@@ -24,16 +24,23 @@
     "primaryAbility": [
       "cha"
     ],
-    "x-multiclass-proficiencies": {
-      "weapons": [
-        "simple"
-      ],
-      "armor": [
-        "light"
-      ],
-      "armorProficiencies": [
+    "multiclass": {
+      "modifiers": [
         {
-          "light": true
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple"
+          ]
         }
       ]
     },
@@ -191,36 +198,74 @@
         8
       ]
     },
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd:warlock:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd:warlock:kit",
+              "srd:warlock:gold"
+            ]
+          }
+        },
+        {
+          "id": "srd:class:warlock:skill",
+          "name": "Skill Proficiency",
+          "count": 2,
+          "from": {
+            "ids": [
+              "srd:skill:arcana",
+              "srd:skill:deception",
+              "srd:skill:history",
+              "srd:skill:intimidation",
+              "srd:skill:investigation",
+              "srd:skill:nature",
+              "srd:skill:religion"
+            ]
+          }
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.wis.proficiency",
+          "target": "saves.wis",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.cha.proficiency",
+          "target": "saves.cha",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple"
+          ]
+        }
+      ]
+    },
     "levels": {
       "1": {
+        "grants": [
+          "srd:warlock:pact-magic",
+          "srd:warlock:otherworldly-patron"
+        ],
         "choices": [
-          {
-            "id": "srd:warlock:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd:warlock:kit",
-                "srd:warlock:gold"
-              ]
-            }
-          },
-          {
-            "id": "srd:class:warlock:skill",
-            "name": "Skill Proficiency",
-            "count": 2,
-            "from": {
-              "ids": [
-                "srd:skill:arcana",
-                "srd:skill:deception",
-                "srd:skill:history",
-                "srd:skill:intimidation",
-                "srd:skill:investigation",
-                "srd:skill:nature",
-                "srd:skill:religion"
-              ]
-            }
-          },
           {
             "id": "srd:class:warlock:subclass",
             "name": "Otherworldly Patron",
@@ -232,40 +277,6 @@
               ]
             }
           }
-        ],
-        "modifiers": [
-          {
-            "key": "saves.wis.proficiency",
-            "target": "saves.wis",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.cha.proficiency",
-            "target": "saves.cha",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.armor.include",
-            "target": "proficiencies.armor",
-            "op": "include",
-            "value": [
-              "light"
-            ]
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple"
-            ]
-          }
-        ],
-        "grants": [
-          "srd:warlock:pact-magic",
-          "srd:warlock:otherworldly-patron"
         ]
       },
       "2": {

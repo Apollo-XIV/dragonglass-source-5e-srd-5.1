@@ -79,62 +79,64 @@
         44
       ]
     },
-    "levels": {
-      "1": {
-        "choices": [
-          {
-            "id": "srd:wizard:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd:wizard:kit",
-                "srd:wizard:gold"
-              ]
-            }
-          },
-          {
-            "id": "srd:class:wizard:skill",
-            "name": "Skill Proficiency",
-            "count": 2,
-            "from": {
-              "ids": [
-                "srd:skill:arcana",
-                "srd:skill:history",
-                "srd:skill:insight",
-                "srd:skill:investigation",
-                "srd:skill:medicine",
-                "srd:skill:religion"
-              ]
-            }
-          }
-        ],
-        "modifiers": [
-          {
-            "key": "saves.int.proficiency",
-            "target": "saves.int",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.wis.proficiency",
-            "target": "saves.wis",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "srd:item:dagger",
-              "srd:item:dart",
-              "srd:item:sling",
-              "srd:item:quarterstaff",
-              "srd:item:light-crossbow"
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd:wizard:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd:wizard:kit",
+              "srd:wizard:gold"
             ]
           }
-        ],
+        },
+        {
+          "id": "srd:class:wizard:skill",
+          "name": "Skill Proficiency",
+          "count": 2,
+          "from": {
+            "ids": [
+              "srd:skill:arcana",
+              "srd:skill:history",
+              "srd:skill:insight",
+              "srd:skill:investigation",
+              "srd:skill:medicine",
+              "srd:skill:religion"
+            ]
+          }
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.int.proficiency",
+          "target": "saves.int",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.wis.proficiency",
+          "target": "saves.wis",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "srd:item:dagger",
+            "srd:item:dart",
+            "srd:item:sling",
+            "srd:item:quarterstaff",
+            "srd:item:light-crossbow"
+          ]
+        }
+      ]
+    },
+    "levels": {
+      "1": {
         "grants": [
           "srd:wizard:arcane-recovery",
           "srd:wizard:spellcasting"

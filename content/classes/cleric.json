@@ -24,17 +24,17 @@
     "primaryAbility": [
       "wis"
     ],
-    "x-multiclass-proficiencies": {
-      "armor": [
-        "light",
-        "medium",
-        "shield"
-      ],
-      "armorProficiencies": [
+    "multiclass": {
+      "modifiers": [
         {
-          "light": true,
-          "medium": true,
-          "shield": true
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light",
+            "medium",
+            "shield"
+          ]
         }
       ]
     },
@@ -95,34 +95,74 @@
         3
       ]
     },
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd:cleric:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd:cleric:kit",
+              "srd:cleric:gold"
+            ]
+          }
+        },
+        {
+          "id": "srd:class:cleric:skill",
+          "name": "Skill Proficiency",
+          "count": 2,
+          "from": {
+            "ids": [
+              "srd:skill:history",
+              "srd:skill:insight",
+              "srd:skill:medicine",
+              "srd:skill:persuasion",
+              "srd:skill:religion"
+            ]
+          }
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.wis.proficiency",
+          "target": "saves.wis",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.cha.proficiency",
+          "target": "saves.cha",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light",
+            "medium",
+            "shield"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple"
+          ]
+        }
+      ]
+    },
     "levels": {
       "1": {
+        "grants": [
+          "srd:cleric:spellcasting",
+          "srd:cleric:divine-domain"
+        ],
         "choices": [
-          {
-            "id": "srd:cleric:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd:cleric:kit",
-                "srd:cleric:gold"
-              ]
-            }
-          },
-          {
-            "id": "srd:class:cleric:skill",
-            "name": "Skill Proficiency",
-            "count": 2,
-            "from": {
-              "ids": [
-                "srd:skill:history",
-                "srd:skill:insight",
-                "srd:skill:medicine",
-                "srd:skill:persuasion",
-                "srd:skill:religion"
-              ]
-            }
-          },
           {
             "id": "srd:class:cleric:subclass",
             "name": "Divine Domain",
@@ -134,42 +174,6 @@
               ]
             }
           }
-        ],
-        "modifiers": [
-          {
-            "key": "saves.wis.proficiency",
-            "target": "saves.wis",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.cha.proficiency",
-            "target": "saves.cha",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.armor.include",
-            "target": "proficiencies.armor",
-            "op": "include",
-            "value": [
-              "light",
-              "medium",
-              "shield"
-            ]
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple"
-            ]
-          }
-        ],
-        "grants": [
-          "srd:cleric:spellcasting",
-          "srd:cleric:divine-domain"
         ]
       },
       "2": {

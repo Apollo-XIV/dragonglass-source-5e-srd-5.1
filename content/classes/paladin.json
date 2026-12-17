@@ -30,21 +30,26 @@
       "str",
       "cha"
     ],
-    "x-multiclass-proficiencies": {
-      "weapons": [
-        "simple",
-        "martial"
-      ],
-      "armor": [
-        "light",
-        "medium",
-        "shield"
-      ],
-      "armorProficiencies": [
+    "multiclass": {
+      "modifiers": [
         {
-          "light": true,
-          "medium": true,
-          "shield": true
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light",
+            "medium",
+            "shield"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple",
+            "martial"
+          ]
         }
       ]
     },
@@ -59,70 +64,72 @@
         "on": "long-rest"
       }
     },
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd:paladin:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd:paladin:kit",
+              "srd:paladin:gold"
+            ]
+          }
+        },
+        {
+          "id": "srd:class:paladin:skill",
+          "name": "Skill Proficiency",
+          "count": 2,
+          "from": {
+            "ids": [
+              "srd:skill:athletics",
+              "srd:skill:insight",
+              "srd:skill:intimidation",
+              "srd:skill:medicine",
+              "srd:skill:persuasion",
+              "srd:skill:religion"
+            ]
+          }
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.wis.proficiency",
+          "target": "saves.wis",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.cha.proficiency",
+          "target": "saves.cha",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light",
+            "medium",
+            "heavy",
+            "shield"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple",
+            "martial"
+          ]
+        }
+      ]
+    },
     "levels": {
       "1": {
-        "choices": [
-          {
-            "id": "srd:paladin:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd:paladin:kit",
-                "srd:paladin:gold"
-              ]
-            }
-          },
-          {
-            "id": "srd:class:paladin:skill",
-            "name": "Skill Proficiency",
-            "count": 2,
-            "from": {
-              "ids": [
-                "srd:skill:athletics",
-                "srd:skill:insight",
-                "srd:skill:intimidation",
-                "srd:skill:medicine",
-                "srd:skill:persuasion",
-                "srd:skill:religion"
-              ]
-            }
-          }
-        ],
-        "modifiers": [
-          {
-            "key": "saves.wis.proficiency",
-            "target": "saves.wis",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.cha.proficiency",
-            "target": "saves.cha",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.armor.include",
-            "target": "proficiencies.armor",
-            "op": "include",
-            "value": [
-              "light",
-              "medium",
-              "heavy",
-              "shield"
-            ]
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple",
-              "martial"
-            ]
-          }
-        ],
         "grants": [
           "srd:paladin:divine-sense",
           "srd:paladin:lay-on-hands"

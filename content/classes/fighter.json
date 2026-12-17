@@ -30,21 +30,26 @@
       "str",
       "dex"
     ],
-    "x-multiclass-proficiencies": {
-      "weapons": [
-        "simple",
-        "martial"
-      ],
-      "armor": [
-        "light",
-        "medium",
-        "shield"
-      ],
-      "armorProficiencies": [
+    "multiclass": {
+      "modifiers": [
         {
-          "light": true,
-          "medium": true,
-          "shield": true
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light",
+            "medium",
+            "shield"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple",
+            "martial"
+          ]
         }
       ]
     },
@@ -94,37 +99,79 @@
         3
       ]
     },
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd:fighter:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd:fighter:kit",
+              "srd:fighter:gold"
+            ]
+          }
+        },
+        {
+          "id": "srd:class:fighter:skill",
+          "name": "Skill Proficiency",
+          "count": 2,
+          "from": {
+            "ids": [
+              "srd:skill:acrobatics",
+              "srd:skill:animal-handling",
+              "srd:skill:athletics",
+              "srd:skill:history",
+              "srd:skill:insight",
+              "srd:skill:intimidation",
+              "srd:skill:perception",
+              "srd:skill:survival"
+            ]
+          }
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.str.proficiency",
+          "target": "saves.str",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.con.proficiency",
+          "target": "saves.con",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light",
+            "medium",
+            "heavy",
+            "shield"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple",
+            "martial"
+          ]
+        }
+      ]
+    },
     "levels": {
       "1": {
+        "grants": [
+          "srd:fighter:fighting-style",
+          "srd:fighter:second-wind"
+        ],
         "choices": [
-          {
-            "id": "srd:fighter:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd:fighter:kit",
-                "srd:fighter:gold"
-              ]
-            }
-          },
-          {
-            "id": "srd:class:fighter:skill",
-            "name": "Skill Proficiency",
-            "count": 2,
-            "from": {
-              "ids": [
-                "srd:skill:acrobatics",
-                "srd:skill:animal-handling",
-                "srd:skill:athletics",
-                "srd:skill:history",
-                "srd:skill:insight",
-                "srd:skill:intimidation",
-                "srd:skill:perception",
-                "srd:skill:survival"
-              ]
-            }
-          },
           {
             "id": "srd:class:fighter:fighting-style-1",
             "name": "Fighting Style",
@@ -136,44 +183,6 @@
               ]
             }
           }
-        ],
-        "modifiers": [
-          {
-            "key": "saves.str.proficiency",
-            "target": "saves.str",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.con.proficiency",
-            "target": "saves.con",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.armor.include",
-            "target": "proficiencies.armor",
-            "op": "include",
-            "value": [
-              "light",
-              "medium",
-              "heavy",
-              "shield"
-            ]
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple",
-              "martial"
-            ]
-          }
-        ],
-        "grants": [
-          "srd:fighter:fighting-style",
-          "srd:fighter:second-wind"
         ]
       },
       "2": {

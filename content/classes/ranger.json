@@ -30,38 +30,45 @@
       "dex",
       "wis"
     ],
-    "x-multiclass-proficiencies": {
-      "skills": [
+    "multiclass": {
+      "choices": [
         {
-          "choose": {
-            "from": [
-              "animal handling",
-              "athletics",
-              "insight",
-              "investigation",
-              "nature",
-              "perception",
-              "stealth",
-              "survival"
-            ],
-            "count": 1
+          "id": "srd:class:ranger:multiclass:skill",
+          "name": "Skill Proficiency",
+          "count": 1,
+          "from": {
+            "ids": [
+              "srd:skill:animal-handling",
+              "srd:skill:athletics",
+              "srd:skill:insight",
+              "srd:skill:investigation",
+              "srd:skill:nature",
+              "srd:skill:perception",
+              "srd:skill:stealth",
+              "srd:skill:survival"
+            ]
           }
         }
       ],
-      "weapons": [
-        "simple",
-        "martial"
-      ],
-      "armor": [
-        "light",
-        "medium",
-        "shield"
-      ],
-      "armorProficiencies": [
+      "modifiers": [
         {
-          "light": true,
-          "medium": true,
-          "shield": true
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light",
+            "medium",
+            "shield"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple",
+            "martial"
+          ]
         }
       ]
     },
@@ -101,71 +108,73 @@
         11
       ]
     },
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd:ranger:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd:ranger:kit",
+              "srd:ranger:gold"
+            ]
+          }
+        },
+        {
+          "id": "srd:class:ranger:skill",
+          "name": "Skill Proficiency",
+          "count": 3,
+          "from": {
+            "ids": [
+              "srd:skill:animal-handling",
+              "srd:skill:athletics",
+              "srd:skill:insight",
+              "srd:skill:investigation",
+              "srd:skill:nature",
+              "srd:skill:perception",
+              "srd:skill:stealth",
+              "srd:skill:survival"
+            ]
+          }
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.str.proficiency",
+          "target": "saves.str",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.dex.proficiency",
+          "target": "saves.dex",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light",
+            "medium",
+            "shield"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple",
+            "martial"
+          ]
+        }
+      ]
+    },
     "levels": {
       "1": {
-        "choices": [
-          {
-            "id": "srd:ranger:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd:ranger:kit",
-                "srd:ranger:gold"
-              ]
-            }
-          },
-          {
-            "id": "srd:class:ranger:skill",
-            "name": "Skill Proficiency",
-            "count": 3,
-            "from": {
-              "ids": [
-                "srd:skill:animal-handling",
-                "srd:skill:athletics",
-                "srd:skill:insight",
-                "srd:skill:investigation",
-                "srd:skill:nature",
-                "srd:skill:perception",
-                "srd:skill:stealth",
-                "srd:skill:survival"
-              ]
-            }
-          }
-        ],
-        "modifiers": [
-          {
-            "key": "saves.str.proficiency",
-            "target": "saves.str",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.dex.proficiency",
-            "target": "saves.dex",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.armor.include",
-            "target": "proficiencies.armor",
-            "op": "include",
-            "value": [
-              "light",
-              "medium",
-              "shield"
-            ]
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple",
-              "martial"
-            ]
-          }
-        ],
         "grants": [
           "srd:ranger:favored-enemy",
           "srd:ranger:natural-explorer"
