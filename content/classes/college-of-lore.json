@@ -29,9 +29,9 @@
             "count": 2,
             "from": {
               "kind": "spell",
-              "allTags": [
-                "spell-level-max:3"
-              ]
+              "spellLevel": {
+                "max": 3
+              }
             },
             "mode": "learned",
             "counts": false,

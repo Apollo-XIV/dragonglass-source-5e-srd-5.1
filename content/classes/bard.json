@@ -301,9 +301,9 @@
             "count": 2,
             "from": {
               "kind": "spell",
-              "allTags": [
-                "spell-level-max:5"
-              ]
+              "spellLevel": {
+                "max": 5
+              }
             },
             "mode": "learned"
           },
@@ -358,9 +358,9 @@
             "count": 2,
             "from": {
               "kind": "spell",
-              "allTags": [
-                "spell-level-max:7"
-              ]
+              "spellLevel": {
+                "max": 7
+              }
             },
             "mode": "learned"
           }

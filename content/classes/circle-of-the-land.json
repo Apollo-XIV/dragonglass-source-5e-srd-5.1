@@ -91,10 +91,10 @@
         "count": 1,
         "from": {
           "kind": "spell",
-          "allTags": [
-            "spell-level:0",
+          "tags": [
             "druid-spell"
-          ]
+          ],
+          "spellLevel": 0
         }
       }
     ]
@@ -141,10 +141,10 @@
         "count": 1,
         "from": {
           "kind": "spell",
-          "allTags": [
-            "spell-level:0",
+          "tags": [
             "druid-spell"
-          ]
+          ],
+          "spellLevel": 0
         }
       }
     ]
@@ -191,10 +191,10 @@
         "count": 1,
         "from": {
           "kind": "spell",
-          "allTags": [
-            "spell-level:0",
+          "tags": [
             "druid-spell"
-          ]
+          ],
+          "spellLevel": 0
         }
       }
     ]
@@ -241,10 +241,10 @@
         "count": 1,
         "from": {
           "kind": "spell",
-          "allTags": [
-            "spell-level:0",
+          "tags": [
             "druid-spell"
-          ]
+          ],
+          "spellLevel": 0
         }
       }
     ]
@@ -291,10 +291,10 @@
         "count": 1,
         "from": {
           "kind": "spell",
-          "allTags": [
-            "spell-level:0",
+          "tags": [
             "druid-spell"
-          ]
+          ],
+          "spellLevel": 0
         }
       }
     ]
@@ -341,10 +341,10 @@
         "count": 1,
         "from": {
           "kind": "spell",
-          "allTags": [
-            "spell-level:0",
+          "tags": [
             "druid-spell"
-          ]
+          ],
+          "spellLevel": 0
         }
       }
     ]
@@ -391,10 +391,10 @@
         "count": 1,
         "from": {
           "kind": "spell",
-          "allTags": [
-            "spell-level:0",
+          "tags": [
             "druid-spell"
-          ]
+          ],
+          "spellLevel": 0
         }
       }
     ]
@@ -441,10 +441,10 @@
         "count": 1,
         "from": {
           "kind": "spell",
-          "allTags": [
-            "spell-level:0",
+          "tags": [
             "druid-spell"
-          ]
+          ],
+          "spellLevel": 0
         }
       }
     ]
